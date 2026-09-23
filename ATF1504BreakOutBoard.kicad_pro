@@ -688,25 +688,17 @@
         "uuid": "b26d10c1-0874-459a-80a4-e525262e670c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1,#PWR112-113,#PWR118,U1,U4-10,PCIe_CAN_1,PCIe_SPI_1",
     "variants": []
   },
   "sheets": [
     [
       "b26d10c1-0874-459a-80a4-e525262e670c",
-      "PrgmCPLD"
+      "ATF1504BreakOutBoard"
     ],
     [
-      "3192f6c9-b7a1-4ab3-91bc-45ef8f896da6",
-      "FTDI USB Tranceiver"
-    ],
-    [
-      "53037b20-c213-4373-a7cc-9e1ba318e54f",
-      "Level Shifter"
-    ],
-    [
-      "86aa8d48-0235-4102-915e-8f1cd64e58d7",
-      "JTAG2IDC"
+      "5a36cfc6-1aa5-46d1-835d-736abfd02810",
+      "Connection PCI CAN Express"
     ]
   ],
   "text_variables": {},
