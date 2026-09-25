@@ -4394,556 +4394,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_Array:ULN2803A"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 13.335 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ULN2803A"
-				(at 0 11.43 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 1.27 -16.51 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-				(at 2.54 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Darlington transistor array"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DIP*W7.62mm* SOIC*7.5x11.6mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ULN2803A_0_1"
-				(rectangle
-					(start -7.62 -15.24)
-					(end 7.62 10.16)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -4.572 5.08) (xy -3.556 5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.556 6.096) (xy -3.556 4.064) (xy -2.032 5.08) (xy -3.556 6.096)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.778 5.08)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 5.08) (xy 4.064 5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.27 2.54)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center -1.27 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center -1.27 -2.286)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center -0.508 5.08)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 5.08) (xy -0.508 7.62) (xy 2.286 7.62)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 6.731) (xy -1.016 6.731)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.969) (xy -1.016 5.969) (xy -0.508 6.731) (xy 0 5.969)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ULN2803A_1_1"
-				(pin input line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name "I1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "I2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "I3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -2.54 0)
-					(length 2.54)
-					(name "I4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -5.08 0)
-					(length 2.54)
-					(name "I5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -7.62 0)
-					(length 2.54)
-					(name "I6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -10.16 0)
-					(length 2.54)
-					(name "I7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -12.7 0)
-					(length 2.54)
-					(name "I8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -17.78 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 7.62 180)
-					(length 2.54)
-					(name "COM"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 -12.7 180)
-					(length 2.54)
-					(name "O8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 -10.16 180)
-					(length 2.54)
-					(name "O7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 -7.62 180)
-					(length 2.54)
-					(name "O6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 -5.08 180)
-					(length 2.54)
-					(name "O5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 -2.54 180)
-					(length 2.54)
-					(name "O4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 0 180)
-					(length 2.54)
-					(name "O3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "O2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "17"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 10.16 5.08 180)
-					(length 2.54)
-					(name "O1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_names
@@ -5695,6 +5145,12 @@
 		(uuid "c34e67f3-e92f-48d8-b5b9-1f61bfbff029")
 	)
 	(junction
+		(at 6.35 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc1bbfd7-c183-462f-97a1-f21ef35449b9")
+	)
+	(junction
 		(at 269.24 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5717,6 +5173,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7daf51a-f408-44d5-92d4-e1ca18121fa2")
+	)
+	(bus_entry
+		(at 3.81 144.78)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cf48965-41da-4cd7-ae8a-63c58f75bc2f")
+	)
+	(bus_entry
+		(at 80.01 86.36)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a55d830c-c705-4ef3-b348-01d5ffc4e333")
 	)
 	(wire
 		(pts
@@ -5750,6 +5224,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 97.79) (xy 50.8 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aefe622-9b13-49dd-b03b-7888b81f91de")
+	)
+	(wire
+		(pts
 			(xy 39.37 27.94) (xy 39.37 30.48)
 		)
 		(stroke
@@ -5777,6 +5261,16 @@
 			(type default)
 		)
 		(uuid "11d96664-f4aa-4357-bcc7-7ee8bcb8e840")
+	)
+	(bus
+		(pts
+			(xy 86.36 59.69) (xy 92.71 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12350b93-631d-47aa-a65c-b978d34ac4ad")
 	)
 	(wire
 		(pts
@@ -5817,6 +5311,16 @@
 			(type default)
 		)
 		(uuid "20c6d344-0369-4e78-ad0b-234f1e2f6cfe")
+	)
+	(wire
+		(pts
+			(xy 113.03 33.02) (xy 113.03 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21e6d27d-04d7-4e43-a1f0-774481b0d973")
 	)
 	(wire
 		(pts
@@ -5967,6 +5471,16 @@
 			(type default)
 		)
 		(uuid "4d2b81b1-dc1b-41d9-8d3d-ab0a6b9b1639")
+	)
+	(wire
+		(pts
+			(xy 6.35 139.7) (xy 6.35 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51af87d4-bfb2-4341-b817-fbcd34416e85")
 	)
 	(wire
 		(pts
@@ -6178,6 +5692,16 @@
 		)
 		(uuid "9b51e46f-2286-44b6-b1f4-f731dcc83c4c")
 	)
+	(bus
+		(pts
+			(xy 80.01 86.36) (xy 81.28 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0a9ccbb-b643-43ef-882b-15e11df05db2")
+	)
 	(wire
 		(pts
 			(xy 125.73 129.54) (xy 128.27 129.54)
@@ -6218,6 +5742,26 @@
 		)
 		(uuid "a6e01a43-9c18-49bc-a07e-026718960d79")
 	)
+	(bus
+		(pts
+			(xy 86.36 54.61) (xy 92.71 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a730e640-a756-4233-8fe6-6ebc8eaf8592")
+	)
+	(wire
+		(pts
+			(xy 5.08 138.43) (xy 6.35 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a980289d-e236-46f5-81d9-cba4e37ee8bb")
+	)
 	(wire
 		(pts
 			(xy 259.08 35.56) (xy 259.08 38.1)
@@ -6230,6 +5774,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 97.79) (xy 59.69 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acce5288-f152-4eec-aa4a-1ab2b94b9ba9")
+	)
+	(wire
+		(pts
 			(xy 143.51 109.22) (xy 143.51 111.76)
 		)
 		(stroke
@@ -6237,6 +5791,16 @@
 			(type default)
 		)
 		(uuid "ae81dbbb-237b-4580-830a-2aff217223ee")
+	)
+	(bus
+		(pts
+			(xy 86.36 44.45) (xy 92.71 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b19ce6d2-700c-4340-a0cd-10098d2b69dc")
 	)
 	(wire
 		(pts
@@ -6358,6 +5922,16 @@
 		)
 		(uuid "caca3c27-5cf2-4fa5-bbe7-6c4bf9fce656")
 	)
+	(bus
+		(pts
+			(xy 1.27 144.78) (xy 3.81 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc4ffb7e-f3dd-4e09-bc0f-bb582f80ff2a")
+	)
 	(wire
 		(pts
 			(xy 143.51 185.42) (xy 143.51 187.96)
@@ -6387,6 +5961,26 @@
 			(type default)
 		)
 		(uuid "d942ce4d-d2fd-4789-a3e9-ff80c77f1f87")
+	)
+	(bus
+		(pts
+			(xy 86.36 49.53) (xy 92.71 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db780508-f1f4-4730-b7df-e17d46a37d8e")
+	)
+	(wire
+		(pts
+			(xy 113.03 69.85) (xy 113.03 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0c08ab2-eae8-407f-b689-e84d525c6c66")
 	)
 	(wire
 		(pts
@@ -6437,6 +6031,36 @@
 			(type default)
 		)
 		(uuid "f63d924b-4787-4e0b-8ab2-9070730b2bb8")
+	)
+	(wire
+		(pts
+			(xy 6.35 147.32) (xy 29.21 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa0defa8-6f0d-4331-add7-0c52c96c6764")
+	)
+	(label "PortA1"
+		(at 6.35 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20ffcfed-c88c-43a6-a515-d35c56c66551")
+	)
+	(label "PortA14"
+		(at 50.8 97.79 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "23898a72-c4f8-4f08-b0fb-f1d34393d0ea")
 	)
 	(global_label "PLCC84_75"
 		(shape input)
@@ -6872,7 +6496,7 @@
 	)
 	(global_label "PLCC84_22"
 		(shape input)
-		(at 29.21 147.32 180)
+		(at 5.08 138.43 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6882,7 +6506,7 @@
 		)
 		(uuid "128dbeaa-82f7-4662-afcb-e863d7cb84b4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 15.5811 147.32 0)
+			(at -8.5489 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8083,6 +7707,30 @@
 		(uuid "52d82ec8-e38d-4bba-a351-45035e6c078c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 114.6411 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PortD[1..16]"
+		(shape input)
+		(at 86.36 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5367ac3a-7bf4-4a74-a340-a860e81d77b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.6424 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9414,6 +9062,30 @@
 			)
 		)
 	)
+	(global_label "PortA[1..16]"
+		(shape input)
+		(at 86.36 44.45 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9c17a5c4-58f5-4bcf-81f4-9bf46a20a4c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.8238 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "PLCC84_39"
 		(shape input)
 		(at 53.34 181.61 270)
@@ -9584,7 +9256,7 @@
 	)
 	(global_label "PLCC84_6"
 		(shape input)
-		(at 50.8 113.03 90)
+		(at 59.69 97.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9594,7 +9266,7 @@
 		)
 		(uuid "ac6aaaeb-248c-4dc9-8363-22d3c6f4675a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 50.8 100.6106 90)
+			(at 72.1094 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9603,6 +9275,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "PortA[1..16]"
+		(shape input)
+		(at 1.27 144.78 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad26dd7f-6152-4b85-9df9-3f2404a66607")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at -13.2662 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -9955,6 +9651,54 @@
 		(uuid "c099c40e-c99f-4a0b-b48f-79cb1c2e2568")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 111.4189 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "PortC[1..16]"
+		(shape input)
+		(at 86.36 54.61 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c0b313cf-fd2b-4658-9cf2-71d33364a4ff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.6424 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "PortA[1..16]"
+		(shape input)
+		(at 81.28 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1f94543-ac33-421c-b8cd-1f2ebec0fb3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.8162 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10638,6 +10382,30 @@
 			)
 		)
 	)
+	(global_label "PortB[1..16]"
+		(shape input)
+		(at 86.36 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ec9b8a31-a2f6-4b2d-81b6-7b76486c3e09")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.6424 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "PLCC84_1"
 		(shape input)
 		(at 63.5 113.03 90)
@@ -10995,135 +10763,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
-		(at 127 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "05b422b8-63de-4b4a-83bc-521db1d74480")
-		(property "Reference" "U7"
-			(at 127 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ULN2803A"
-			(at 127 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 128.27 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-			(at 129.54 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-			(at 127 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "9"
-			(uuid "3797b41d-31d9-4393-97c2-bd325576367a")
-		)
-		(pin "8"
-			(uuid "8fb3cde2-aa17-4e55-8f76-952cdcf10ef4")
-		)
-		(pin "4"
-			(uuid "cd3a7990-6a7b-41ae-879f-500343a15b96")
-		)
-		(pin "1"
-			(uuid "d150f3a5-5e82-4bd9-a1be-504b854e9153")
-		)
-		(pin "2"
-			(uuid "79ac51d8-6962-44ef-a018-d47d14c7d646")
-		)
-		(pin "3"
-			(uuid "4789fced-d488-45a1-861a-58417e8ea32d")
-		)
-		(pin "5"
-			(uuid "494ca882-84c8-4f13-9387-1fd30cb99720")
-		)
-		(pin "6"
-			(uuid "bfe0c0cc-e4ee-4222-a602-d24cd4d5d412")
-		)
-		(pin "7"
-			(uuid "80e68c2f-294a-487a-911e-ba3936f14813")
-		)
-		(pin "16"
-			(uuid "57205744-02ac-4dff-b36b-370099ce3788")
-		)
-		(pin "10"
-			(uuid "064cb483-56b7-4b4f-8e9b-67f9b61af278")
-		)
-		(pin "11"
-			(uuid "f7ccec2c-5b56-412d-a71b-c286cc78e8a9")
-		)
-		(pin "12"
-			(uuid "929ef4ba-2ea5-46c9-9b37-e4f940b8f6c7")
-		)
-		(pin "13"
-			(uuid "450c2925-c7a5-4416-896d-bb5f65d4e4e5")
-		)
-		(pin "17"
-			(uuid "b8607ebe-b095-4ce1-b635-029c9e12b13d")
-		)
-		(pin "18"
-			(uuid "7599027d-2e3a-4d4e-a753-ed0b10624121")
-		)
-		(pin "15"
-			(uuid "132ad41e-bffb-43de-99a0-c98e358d984c")
-		)
-		(pin "14"
-			(uuid "85c6f979-a855-4e83-ada3-021fd3a29fdf")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "U7")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -11676,8 +11315,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
-		(at 76.2 69.85 0)
+		(lib_id "power:+5V")
+		(at 113.03 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11685,42 +11324,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "13049142-5d5a-492d-bcba-baadb70b5d85")
-		(property "Reference" "U4"
-			(at 76.2 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ULN2803A"
-			(at 76.2 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 77.47 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-			(at 78.74 74.93 0)
+		(uuid "1143449b-94ef-4fb7-80c1-aff9014e1f11")
+		(property "Reference" "#PWR0114"
+			(at 113.03 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11730,8 +11336,18 @@
 				)
 			)
 		)
-		(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-			(at 76.2 69.85 0)
+		(property "Value" "+5V"
+			(at 113.03 27.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11741,64 +11357,34 @@
 				)
 			)
 		)
-		(pin "9"
-			(uuid "1353b1a5-c1ef-4a30-beb6-04131abd16c1")
+		(property "Datasheet" ""
+			(at 113.03 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "8"
-			(uuid "4f8d2c5e-6bc8-44ea-9c12-32475b7df70b")
-		)
-		(pin "4"
-			(uuid "4b17af30-8f85-43be-a4cd-d50ed5071a9e")
+		(property "Description" ""
+			(at 113.03 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "4d27afde-e1e2-45ca-97db-876a6cacce10")
-		)
-		(pin "2"
-			(uuid "2e453aa0-8670-4773-8caf-d3ee60df7569")
-		)
-		(pin "3"
-			(uuid "7f76e18b-b8d0-43b4-9176-721e3e7d8436")
-		)
-		(pin "5"
-			(uuid "f848e235-9874-447f-9fc3-05ffbc5fa221")
-		)
-		(pin "6"
-			(uuid "429a3f51-2824-4d20-b3f2-6d1aea8181c9")
-		)
-		(pin "7"
-			(uuid "23623e70-92b5-4640-8f88-686d1af571be")
-		)
-		(pin "16"
-			(uuid "0bac95f1-8e45-4804-8118-e5d0692e8353")
-		)
-		(pin "10"
-			(uuid "4312c6d8-4dfa-4de8-9499-6842d96d40e3")
-		)
-		(pin "11"
-			(uuid "dea4b55e-df55-4af8-b384-f4624ca5bd8f")
-		)
-		(pin "12"
-			(uuid "7837d25c-adf4-4da3-84a1-b39834a117c3")
-		)
-		(pin "13"
-			(uuid "82ddc587-1874-4779-b9c0-6d2d14d94436")
-		)
-		(pin "17"
-			(uuid "42df14e1-b40d-4645-8389-e801f4bf9841")
-		)
-		(pin "18"
-			(uuid "7d97fdfe-2d9d-467b-9d7f-cb04093fa8b2")
-		)
-		(pin "15"
-			(uuid "510bc93b-c7f9-45ab-b4e8-0c3f50b868fc")
-		)
-		(pin "14"
-			(uuid "df197357-b34a-4500-bc47-79edd06bb9ae")
+			(uuid "7df5fc97-07a9-4f6a-a53e-a63a12cc48c0")
 		)
 		(instances
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "U4")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -12680,264 +12266,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
-		(at 127 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e373845-f01c-4111-8e13-3eaddf61488a")
-		(property "Reference" "U8"
-			(at 127 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ULN2803A"
-			(at 127 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 128.27 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-			(at 129.54 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-			(at 127 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "9"
-			(uuid "23fd0b73-8bda-4c52-86f1-6b383f9b4a48")
-		)
-		(pin "8"
-			(uuid "47e78ba4-a7b9-4a54-9df7-4c77e105e777")
-		)
-		(pin "4"
-			(uuid "1bffa7c0-f1ed-4ba5-91df-673a94f01ef0")
-		)
-		(pin "1"
-			(uuid "beb3d846-6875-4184-890f-ad80b13465bf")
-		)
-		(pin "2"
-			(uuid "74861db6-0eec-43b2-95a2-5bc3a6b0d1f3")
-		)
-		(pin "3"
-			(uuid "013696c0-6b8a-43f0-8253-165eda800af0")
-		)
-		(pin "5"
-			(uuid "7b35c492-30d8-45b8-83f3-e397538a625a")
-		)
-		(pin "6"
-			(uuid "378f9ade-98ef-4b29-bc53-3205bff3622c")
-		)
-		(pin "7"
-			(uuid "49ff3032-4d1c-421e-9e2d-4544ea7504a4")
-		)
-		(pin "16"
-			(uuid "4e748bb8-8b64-4b32-a6c4-9b5153f9da88")
-		)
-		(pin "10"
-			(uuid "309c5e15-cdd3-4030-80c7-85fac84abb3b")
-		)
-		(pin "11"
-			(uuid "7eaaca39-71b8-464d-bad2-bec81bdebe49")
-		)
-		(pin "12"
-			(uuid "7fd889b1-a359-4c29-bff5-60409cd7e050")
-		)
-		(pin "13"
-			(uuid "f5615efe-c8c2-4bc2-bab1-14f7b02166f4")
-		)
-		(pin "17"
-			(uuid "1aa74c76-1b07-45d1-819d-475afb7b03c1")
-		)
-		(pin "18"
-			(uuid "7fcca977-59d1-4704-a9e7-57ab1cc1d90f")
-		)
-		(pin "15"
-			(uuid "440d18b5-cfd4-4370-8ade-ad271f51e242")
-		)
-		(pin "14"
-			(uuid "1fb162ee-9750-49f3-bded-acb41557cb49")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
-		(at 156.21 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "49868db1-03a4-4840-b5bd-009b3adad833")
-		(property "Reference" "U10"
-			(at 156.21 55.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ULN2803A"
-			(at 156.21 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 157.48 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-			(at 158.75 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-			(at 156.21 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "9"
-			(uuid "b9c76526-e0a1-462e-a0d1-c92838006bdf")
-		)
-		(pin "8"
-			(uuid "4a2a96b7-c205-481e-ac83-5eac5f933d71")
-		)
-		(pin "4"
-			(uuid "6cd53bc9-2273-4393-b21c-3b6818286203")
-		)
-		(pin "1"
-			(uuid "1d2300c7-887d-42c9-a7e0-4cd4ae23a48b")
-		)
-		(pin "2"
-			(uuid "06456d30-dc20-43cd-9dec-dc3671f2ef41")
-		)
-		(pin "3"
-			(uuid "d77c8751-5c19-4df5-91e8-fec6dba5c432")
-		)
-		(pin "5"
-			(uuid "a903c986-79a5-4560-aec3-b3d75a5264a6")
-		)
-		(pin "6"
-			(uuid "367a4d80-004d-42aa-be67-0f030f802ede")
-		)
-		(pin "7"
-			(uuid "f3d22935-b3e1-4e82-b609-6ed4ad7db504")
-		)
-		(pin "16"
-			(uuid "70072759-7bff-4280-8e68-3dc8e7ce3787")
-		)
-		(pin "10"
-			(uuid "e0005d86-10fd-49f3-978d-aaeda8b00b47")
-		)
-		(pin "11"
-			(uuid "fdccdf5c-7b21-4711-9dbb-c3f62809777e")
-		)
-		(pin "12"
-			(uuid "392e9e11-4bee-40ed-9ad2-9fd407fa5413")
-		)
-		(pin "13"
-			(uuid "c57e3997-1a24-4193-9136-84ade70d0cf7")
-		)
-		(pin "17"
-			(uuid "d13f9c9c-fe9f-4fd6-ab13-24bc82c22f17")
-		)
-		(pin "18"
-			(uuid "26a160af-c108-4d72-8258-f9d638c013a2")
-		)
-		(pin "15"
-			(uuid "e09944e6-bcb5-4c33-8080-e35030c39fa3")
-		)
-		(pin "14"
-			(uuid "b06ecf77-0b2d-4510-a713-2224453610c0")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "U10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 60.96 184.15 0)
 		(unit 1)
@@ -13812,135 +13140,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
-		(at 156.21 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "837fe3b0-6443-4fee-a4dc-73d6768dbd13")
-		(property "Reference" "U9"
-			(at 156.21 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ULN2803A"
-			(at 156.21 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 157.48 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-			(at 158.75 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-			(at 156.21 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "9"
-			(uuid "5ec027c1-8a6b-4195-bd10-41839ec01275")
-		)
-		(pin "8"
-			(uuid "3602ee13-6268-4a27-b059-70048ba1cc7c")
-		)
-		(pin "4"
-			(uuid "e3adc692-7fdd-4cc4-b6b2-c29168804485")
-		)
-		(pin "1"
-			(uuid "234c896f-7908-42f3-9745-16ab3cfe72b1")
-		)
-		(pin "2"
-			(uuid "c505b68e-f1fa-4f3e-9b18-941fb0fd8e5c")
-		)
-		(pin "3"
-			(uuid "376e08d8-3b17-4c82-a69a-50d0f14cc01a")
-		)
-		(pin "5"
-			(uuid "eddbc3de-1c74-41c5-b750-3f8428f0eee4")
-		)
-		(pin "6"
-			(uuid "0ee4baf4-808c-4151-aa49-9812eec11411")
-		)
-		(pin "7"
-			(uuid "1726d707-6db3-4f4f-9baf-a29d65453bad")
-		)
-		(pin "16"
-			(uuid "8fa766b0-2539-437b-8063-91fdc9f116bb")
-		)
-		(pin "10"
-			(uuid "c459bc8e-24a5-4683-8163-8253fdf144ed")
-		)
-		(pin "11"
-			(uuid "ae31ad1a-dfcc-4e4d-a3cd-6a4052d276b4")
-		)
-		(pin "12"
-			(uuid "5a974163-5fe4-48b5-943e-6ca731f1240c")
-		)
-		(pin "13"
-			(uuid "f3e5daf8-2fac-4ca4-860f-98d6c644782f")
-		)
-		(pin "17"
-			(uuid "c0859985-405a-4e94-91a2-a41fbf99b669")
-		)
-		(pin "18"
-			(uuid "149b32af-b2f6-4443-8487-f808d656436b")
-		)
-		(pin "15"
-			(uuid "1fe0ded1-ef5c-4862-b31b-8f281d347a81")
-		)
-		(pin "14"
-			(uuid "264e74a2-62e1-41f9-ae9b-30fdfbe2417f")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "U9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 276.86 38.1 180)
 		(unit 1)
@@ -14020,8 +13219,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
-		(at 100.33 31.75 0)
+		(lib_name "GND_1")
+		(lib_id "power:GND")
+		(at 113.03 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14029,42 +13229,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "88a3d5d4-b138-4908-b6c3-b692045415e7")
-		(property "Reference" "U5"
-			(at 100.33 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ULN2803A"
-			(at 100.33 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 101.6 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-			(at 102.87 36.83 0)
+		(uuid "9facfd6e-10fc-4dee-ba00-6c2c61330d1c")
+		(property "Reference" "#PWR02"
+			(at 113.03 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14074,8 +13241,18 @@
 				)
 			)
 		)
-		(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-			(at 100.33 31.75 0)
+		(property "Value" "GND"
+			(at 113.157 79.3242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14085,64 +13262,34 @@
 				)
 			)
 		)
-		(pin "9"
-			(uuid "15f58c77-04b9-4f80-8555-c4053ec1fafd")
+		(property "Datasheet" ""
+			(at 113.03 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
-		(pin "8"
-			(uuid "f8d2a429-98e3-4c5a-8a15-cb720078e3cd")
-		)
-		(pin "4"
-			(uuid "813d1002-69d5-41cc-ac29-f01b5d32e777")
+		(property "Description" ""
+			(at 113.03 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "9ac8da88-14e4-47c7-b0fe-d15de0f78d8b")
-		)
-		(pin "2"
-			(uuid "fff21c78-0b8f-4af9-8bd2-af2a4b7ebf94")
-		)
-		(pin "3"
-			(uuid "f1078136-8f38-429c-9b00-481575256153")
-		)
-		(pin "5"
-			(uuid "acbb8973-9cc6-4515-be95-a6b71bc9b9c0")
-		)
-		(pin "6"
-			(uuid "66e3fcad-10c1-4870-8639-da00d1a7fefe")
-		)
-		(pin "7"
-			(uuid "c2c5cf25-9913-461f-9ad1-9154b87d4c86")
-		)
-		(pin "16"
-			(uuid "8e123518-69a3-4599-9c2d-af1573ac6138")
-		)
-		(pin "10"
-			(uuid "b5236d92-588b-47f7-a6db-f34d515fbe21")
-		)
-		(pin "11"
-			(uuid "a60f7846-1428-401e-94e2-25769cb6a63c")
-		)
-		(pin "12"
-			(uuid "877fb859-0df7-4c2f-aeed-d3d5deea4efb")
-		)
-		(pin "13"
-			(uuid "81fac7fe-e680-48c3-ad72-891ce35962d3")
-		)
-		(pin "17"
-			(uuid "f85b85f3-65de-4fab-b3e1-aabeb5daa75f")
-		)
-		(pin "18"
-			(uuid "4be7e2e5-be9e-47d5-ad8f-8f7a71329efc")
-		)
-		(pin "15"
-			(uuid "bc67d0ae-1e64-4d24-af4e-699633c4da40")
-		)
-		(pin "14"
-			(uuid "2baeee4a-b9de-48eb-a11b-7d18c7f18a34")
+			(uuid "d034b5be-8bee-4433-b71b-24b3bb4d5a9a")
 		)
 		(instances
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "U5")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -14301,135 +13448,6 @@
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
-		(at 101.6 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b91ae485-99a5-42f9-98d9-c12294d8ed00")
-		(property "Reference" "U6"
-			(at 101.6 54.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ULN2803A"
-			(at 101.6 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 102.87 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-			(at 104.14 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-			(at 101.6 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "9"
-			(uuid "8bb583bd-20f0-4822-93b2-98350bd9069e")
-		)
-		(pin "8"
-			(uuid "8c385ce1-90d7-4141-8572-37214670547b")
-		)
-		(pin "4"
-			(uuid "b997abb9-d038-48b2-a3bb-a298b70827bc")
-		)
-		(pin "1"
-			(uuid "0f324160-9381-4f5b-9d57-0acd3c6d6a5c")
-		)
-		(pin "2"
-			(uuid "a6856c05-edb0-4e93-b5b3-f551e451ae2b")
-		)
-		(pin "3"
-			(uuid "c8d97f42-28fc-48d5-a344-244d252ba3e3")
-		)
-		(pin "5"
-			(uuid "508e200c-8afe-4b49-95d6-eae52863f927")
-		)
-		(pin "6"
-			(uuid "ea488136-52b1-4e91-bde8-092276b49e17")
-		)
-		(pin "7"
-			(uuid "975c5dc6-d925-4aba-b1d6-945d02bb9995")
-		)
-		(pin "16"
-			(uuid "50e1c077-640a-40a3-b4dc-9dbfd0c0081a")
-		)
-		(pin "10"
-			(uuid "41f1bffd-ecf9-4c42-bbbd-e7db49305912")
-		)
-		(pin "11"
-			(uuid "ccec5061-28a5-492c-bfef-fc390c1c29ea")
-		)
-		(pin "12"
-			(uuid "cdbbc1ac-7b1c-47bb-b8b9-7a33d139e027")
-		)
-		(pin "13"
-			(uuid "d8f7865c-978a-4dd6-9383-675ecd789da6")
-		)
-		(pin "17"
-			(uuid "3416aea9-b5c8-4459-88f9-8bb98675e138")
-		)
-		(pin "18"
-			(uuid "4eb82311-b72c-40ff-bdb8-d520e3564c68")
-		)
-		(pin "15"
-			(uuid "6177720f-a295-4f28-b698-bdb346949faf")
-		)
-		(pin "14"
-			(uuid "173888cd-3df9-4d98-8b36-ff2f656b8ea5")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -15004,135 +14022,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_Array:ULN2803A")
-		(at 76.2 31.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "eeb88ea3-f637-4a84-bec6-0a9de1c2f699")
-		(property "Reference" "U1"
-			(at 76.2 16.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ULN2803A"
-			(at 76.2 19.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-18W_7.5x11.6mm_P1.27mm"
-			(at 77.47 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/uln2803a.pdf"
-			(at 78.74 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Darlington Transistor Arrays, SOIC18/DIP18"
-			(at 76.2 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "9"
-			(uuid "3d0ecbc6-ac00-4243-806a-96313a74d23c")
-		)
-		(pin "8"
-			(uuid "205309f7-4d1b-4642-9ef3-c10a964b4293")
-		)
-		(pin "4"
-			(uuid "0a44f06b-406e-4c91-a301-036497cf9c42")
-		)
-		(pin "1"
-			(uuid "90e6bdfe-29f2-4239-b05e-34947665ac8f")
-		)
-		(pin "2"
-			(uuid "9e2d79f6-a168-474f-bd89-7ac09671f6bf")
-		)
-		(pin "3"
-			(uuid "b24b8d3c-2dd1-4e9b-891c-8d08e7692255")
-		)
-		(pin "5"
-			(uuid "d0e823fe-844b-4dbe-9000-aec0b4d986c7")
-		)
-		(pin "6"
-			(uuid "05c0b5f8-373b-49bf-9a6c-f44f3a46e2c4")
-		)
-		(pin "7"
-			(uuid "87215035-a0e2-43ed-a4be-4e40c45d549b")
-		)
-		(pin "16"
-			(uuid "f6d788a3-f16e-434e-898c-b8b8eb4fc52d")
-		)
-		(pin "10"
-			(uuid "8e447882-6688-479d-8b2a-fedc005b817c")
-		)
-		(pin "11"
-			(uuid "25bfaf1f-f170-42f1-8d3f-eba6a1aa989b")
-		)
-		(pin "12"
-			(uuid "308daebc-0ea6-4730-b0c5-3193566147df")
-		)
-		(pin "13"
-			(uuid "892b574f-bedd-47b8-af6d-f303651af2d2")
-		)
-		(pin "17"
-			(uuid "349e6898-49ee-4562-8d06-9b79df24828f")
-		)
-		(pin "18"
-			(uuid "8e4b72de-62b0-432d-a6e6-1900b7a6da40")
-		)
-		(pin "15"
-			(uuid "ad920085-3bde-4c7e-af7e-75d5a3bd89a3")
-		)
-		(pin "14"
-			(uuid "8f3f0aaf-167a-49e1-b600-a5dadfb7eeae")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 39.37 27.94 0)
 		(unit 1)
@@ -15547,6 +14436,112 @@
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 92.71 35.56)
+		(size 39.37 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e303380e-8583-42bd-8ac9-59b613dbd195")
+		(property "Sheetname" "DIO_2_LED"
+			(at 92.71 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DIO_2_LED.kicad_sch"
+			(at 92.71 70.4346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Ground" passive
+			(at 113.03 69.85 270)
+			(uuid "34147d84-0e34-461b-8455-7a467e095661")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PortA[1..16]" input
+			(at 92.71 44.45 180)
+			(uuid "999b7fe4-9459-425d-8b4f-3a8138c3645c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PortB[1..16]" input
+			(at 92.71 49.53 180)
+			(uuid "fd3a2a8b-df92-42de-a71b-02fbea57c3f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PortC[1..16]" input
+			(at 92.71 54.61 180)
+			(uuid "969cdb3e-5950-452d-ab52-fcfe30563aab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PortD[1..16]" input
+			(at 92.71 59.69 180)
+			(uuid "58df40c9-78a3-415c-9b9e-a689e7a55b68")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" passive
+			(at 113.03 35.56 90)
+			(uuid "3910db0a-bcf8-4a52-a985-a39cdd84e9a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "ATF1504BreakOutBoard"
+				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
+					(page "3")
 				)
 			)
 		)

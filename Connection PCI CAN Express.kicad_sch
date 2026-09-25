@@ -1278,6 +1278,22 @@
 		)
 		(uuid "c049be19-49fb-45bd-9bf5-5aa7328a601d")
 	)
+	(no_connect
+		(at 78.74 99.06)
+		(uuid "346b1546-d0b6-4384-a30b-64aa28e4fe70")
+	)
+	(no_connect
+		(at 91.44 101.6)
+		(uuid "386c374b-b445-4ebb-8fc4-41745b134322")
+	)
+	(no_connect
+		(at 78.74 101.6)
+		(uuid "80453c5e-acb8-49d4-a484-f0ea45d7a50e")
+	)
+	(no_connect
+		(at 91.44 99.06)
+		(uuid "be4fb309-8335-467f-b4ed-d9edaff653c9")
+	)
 	(wire
 		(pts
 			(xy 91.44 106.68) (xy 101.6 106.68)

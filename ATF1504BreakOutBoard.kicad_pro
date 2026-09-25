@@ -488,7 +488,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -688,7 +688,7 @@
         "uuid": "b26d10c1-0874-459a-80a4-e525262e670c"
       }
     ],
-    "used_designators": "#PWR1,#PWR112-113,#PWR118,U1,U4-10,PCIe_CAN_1,PCIe_SPI_1",
+    "used_designators": "D1,#PWR1-2,#PWR33,#PWR112-114,#PWR118,DS1-2,U1,U4-19,PCIe_CAN_1,PCIe_SPI_1,RN1-2",
     "variants": []
   },
   "sheets": [
@@ -699,6 +699,10 @@
     [
       "5a36cfc6-1aa5-46d1-835d-736abfd02810",
       "Connection PCI CAN Express"
+    ],
+    [
+      "e303380e-8583-42bd-8ac9-59b613dbd195",
+      "DIO_2_LED"
     ]
   ],
   "text_variables": {},
