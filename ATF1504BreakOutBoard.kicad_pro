@@ -688,7 +688,7 @@
         "uuid": "b26d10c1-0874-459a-80a4-e525262e670c"
       }
     ],
-    "used_designators": "#PWR1-6,#PWR8,#PWR19-21,#PWR33,#PWR112-123,D1,PCIe_CAN_1,U1,U4-19,DS1-2,PCIe_SPI_1,RN1-2,R2R_1,R1k_network_2-8,SW2,#FLG105",
+    "used_designators": "D1,#PWR1-6,#PWR8,#PWR19-21,#PWR33,#PWR112-123,DS1-2,U1,U4-19,PCIe_CAN_1,PCIe_SPI_1,RN1-2,R2R_1,R1k_network_2-8,SW2,#FLG105",
     "variants": []
   },
   "sheets": [
