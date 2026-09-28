@@ -56,7 +56,7 @@
           "corner_smoothing": 0,
           "fill_mode": 1,
           "hatch_gap": 0.62,
-          "hatch_orientation": 38.0,
+          "hatch_orientation": 62.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 0.38,
@@ -688,7 +688,7 @@
         "uuid": "b26d10c1-0874-459a-80a4-e525262e670c"
       }
     ],
-    "used_designators": "D1,#PWR1-6,#PWR8,#PWR19-21,#PWR33,#PWR112-123,DS1-2,U1,U4-19,PCIe_CAN_1,PCIe_SPI_1,RN1-2,R2R_1,R1k_network_2-8,SW2,#FLG105",
+    "used_designators": "D1,#PWR1-6,#PWR8,#PWR19-21,#PWR32-33,#PWR36-37,#PWR58-63,#PWR112-123,ADRSW1,DS1-2,U1,U4-19,PCIe_CAN_1,PCIe_SPI_1,RN1-2,R2R_1,R1k_network_2-8,SW1-2,R8-11,#FLG105-106,J2-9,C1,C12,IC1,TP_A1-12,TP_PS1-3,TP_~{CntEN}1",
     "variants": []
   },
   "sheets": [
@@ -699,38 +699,6 @@
     [
       "5a36cfc6-1aa5-46d1-835d-736abfd02810",
       "Connection PCI CAN Express"
-    ],
-    [
-      "e303380e-8583-42bd-8ac9-59b613dbd195",
-      "DIO_2_LED0"
-    ],
-    [
-      "60010d2e-7d92-4f1e-aade-6daa4b42a4f9",
-      "DIO_2_LED1"
-    ],
-    [
-      "817f1835-ee70-4d8e-9acf-c0f823bed9ab",
-      "DIO_2_LED2"
-    ],
-    [
-      "462bc951-8b4a-456b-99ce-6c2c10bd0e61",
-      "DIO_2_LED3"
-    ],
-    [
-      "18640826-3903-47de-89a4-27e86fdacbb2",
-      "DIO_2_LED4"
-    ],
-    [
-      "7e6d1a45-a80c-40bc-85ca-231e9b332878",
-      "DIO_2_LED5"
-    ],
-    [
-      "703a0b5b-702f-4994-a3d4-7dfbcd46641c",
-      "DIO_2_LED6"
-    ],
-    [
-      "9fda94fb-3f86-4cde-8092-f602c880b852",
-      "DIO_2_LED7"
     ]
   ],
   "text_variables": {},
