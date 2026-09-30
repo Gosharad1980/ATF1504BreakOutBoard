@@ -561,145 +561,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "+5V_5"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_5_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_5_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "+5V_6"
 			(power global)
 			(pin_numbers
@@ -10703,12 +10564,12 @@
 		(uuid "10854fd8-e4fc-4c22-9a9c-7f7b3a5b4867")
 	)
 	(label "PortC9"
-		(at 71.12 67.31 180)
+		(at 78.74 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "11a2b949-7453-4407-b9d7-0f85809fe99b")
 	)
@@ -10723,7 +10584,7 @@
 		(uuid "11e8f81e-09cf-46c7-9130-f90b78e929f9")
 	)
 	(label "PortA6"
-		(at 41.91 64.77 0)
+		(at 29.21 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10753,12 +10614,12 @@
 		(uuid "156865fa-3bae-469e-95c1-5d45bda7fc9e")
 	)
 	(label "PortC2"
-		(at 83.82 80.01 0)
+		(at 66.04 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "16a77ac1-5df0-4ee1-bc41-25b63a79b254")
 	)
@@ -10783,12 +10644,12 @@
 		(uuid "18bcd011-4618-4edf-b987-41483ad8163d")
 	)
 	(label "PortB5"
-		(at 29.21 106.68 180)
+		(at 34.29 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "19bcbce2-6278-4e5e-a2f6-003f2c2a50f3")
 	)
@@ -10853,12 +10714,12 @@
 		(uuid "1c9e2547-8b24-4a4b-9071-ee8c3ab61903")
 	)
 	(label "PortC8"
-		(at 71.12 69.85 180)
+		(at 76.2 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "1cf46769-e137-4e09-a3b6-09f7cf066d1d")
 	)
@@ -10883,12 +10744,12 @@
 		(uuid "1fa3663a-b6ec-4acc-838c-15731500b994")
 	)
 	(label "PortB4"
-		(at 29.21 109.22 180)
+		(at 31.75 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "22ca7872-a13a-4a1c-8a27-e29bb3539fdc")
 	)
@@ -10923,12 +10784,12 @@
 		(uuid "2449cfbd-4438-44aa-aaba-785ac407c324")
 	)
 	(label "PortB3"
-		(at 29.21 111.76 180)
+		(at 29.21 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "251191f2-eace-4962-99fa-2e6b909fcf91")
 	)
@@ -10943,7 +10804,7 @@
 		(uuid "25e2f8e7-5f52-407a-8e2e-d38fe0414780")
 	)
 	(label "PortD9"
-		(at 71.12 102.87 180)
+		(at 71.12 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10963,7 +10824,7 @@
 		(uuid "286e76a5-f4af-44a2-944f-8a3f652f3206")
 	)
 	(label "PortD14"
-		(at 71.12 100.33 180)
+		(at 68.58 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10973,22 +10834,22 @@
 		(uuid "299cbef0-3615-48db-93ec-36b2e5addb9f")
 	)
 	(label "PortB8"
-		(at 29.21 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2a275536-243e-4fb5-9c2e-59ab651572d7")
-	)
-	(label "PortB2"
-		(at 41.91 96.52 0)
+		(at 36.83 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
+		)
+		(uuid "2a275536-243e-4fb5-9c2e-59ab651572d7")
+	)
+	(label "PortB2"
+		(at 44.45 118.11 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
 		)
 		(uuid "2aef6976-b334-483b-9ff0-6bde81606900")
 	)
@@ -11073,22 +10934,22 @@
 		(uuid "368b7df6-cfaa-4d76-a291-e77808c78fc8")
 	)
 	(label "PortC7"
-		(at 83.82 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "37de4c64-1e94-4190-a6fc-bbd0aeb99f35")
-	)
-	(label "PortC4"
-		(at 71.12 74.93 180)
+		(at 71.12 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
+		)
+		(uuid "37de4c64-1e94-4190-a6fc-bbd0aeb99f35")
+	)
+	(label "PortC4"
+		(at 71.12 106.68 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "37e4636a-c8bc-44fb-9740-c89af5640973")
 	)
@@ -11103,7 +10964,7 @@
 		(uuid "3833f73f-e382-47e5-9d2a-c48b106b5be0")
 	)
 	(label "PortD1"
-		(at 71.12 115.57 180)
+		(at 83.82 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11123,7 +10984,7 @@
 		(uuid "3c0415ee-3e0a-4258-b057-3b5670a669db")
 	)
 	(label "PortA9"
-		(at 41.91 69.85 0)
+		(at 34.29 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11183,7 +11044,7 @@
 		(uuid "459a4720-3c72-4f50-acf3-5a26edbd6b49")
 	)
 	(label "PortD16"
-		(at 71.12 97.79 180)
+		(at 66.04 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11193,12 +11054,12 @@
 		(uuid "467e52c2-f9c9-487c-a034-cf25a5aed7a8")
 	)
 	(label "PortB9"
-		(at 29.21 101.6 180)
+		(at 39.37 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "48ce9723-485c-4f38-b8d5-568d52c76a3f")
 	)
@@ -11213,7 +11074,7 @@
 		(uuid "4b4674e4-1142-4ce0-9132-f3dcb2d8068a")
 	)
 	(label "PortA14"
-		(at 29.21 64.77 180)
+		(at 29.21 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11223,7 +11084,7 @@
 		(uuid "4bdb7fcc-b621-40ee-86b8-6d2775128cea")
 	)
 	(label "PortD10"
-		(at 83.82 107.95 0)
+		(at 76.2 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11233,7 +11094,7 @@
 		(uuid "4d29f2a7-dc92-4a72-af73-ba9aa7c08a22")
 	)
 	(label "PortD4"
-		(at 71.12 110.49 180)
+		(at 78.74 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11243,7 +11104,7 @@
 		(uuid "4e09238b-7f66-49ab-9e23-5ca0a0d76950")
 	)
 	(label "PortA3"
-		(at 29.21 77.47 180)
+		(at 41.91 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11263,12 +11124,12 @@
 		(uuid "5236c6c1-7576-4b81-ba16-5d0b473582a1")
 	)
 	(label "PortB12"
-		(at 41.91 109.22 0)
+		(at 31.75 118.11 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "533a253b-78b3-4d4f-896c-d6f2a54fe099")
 	)
@@ -11283,7 +11144,7 @@
 		(uuid "53af2b68-b351-4029-a363-700961a6ec38")
 	)
 	(label "PortA15"
-		(at 41.91 80.01 0)
+		(at 44.45 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11313,7 +11174,7 @@
 		(uuid "5470f2a3-2859-4cb2-8b5b-30a260946c4f")
 	)
 	(label "PortA5"
-		(at 29.21 72.39 180)
+		(at 36.83 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11343,17 +11204,17 @@
 		(uuid "55d07079-2257-4234-be49-29a21df85878")
 	)
 	(label "PortC10"
-		(at 83.82 72.39 0)
+		(at 73.66 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "5b656720-8e9b-4105-98e2-77dfe1bad4a6")
 	)
 	(label "PortA2"
-		(at 41.91 62.23 0)
+		(at 26.67 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11363,12 +11224,12 @@
 		(uuid "5f9dd2e0-ba4c-4ced-8337-5b2162237541")
 	)
 	(label "PortC12"
-		(at 83.82 67.31 0)
+		(at 78.74 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "609c2319-6c1c-449a-b78b-450edd4f9210")
 	)
@@ -11383,12 +11244,12 @@
 		(uuid "61c0383c-e54e-446d-b16e-fbfe5f077ef7")
 	)
 	(label "PortC5"
-		(at 71.12 72.39 180)
+		(at 73.66 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6200bef6-97c0-4422-83cb-887882bec6e3")
 	)
@@ -11443,7 +11304,7 @@
 		(uuid "65afd44f-5f22-495e-81e7-89a92af3b49a")
 	)
 	(label "PortA16"
-		(at 29.21 62.23 180)
+		(at 26.67 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11513,7 +11374,7 @@
 		(uuid "6ab06416-327f-4399-b128-24c2a4e09e10")
 	)
 	(label "PortD2"
-		(at 83.82 115.57 0)
+		(at 83.82 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11533,12 +11394,12 @@
 		(uuid "6ae17291-1d8f-4742-8962-3ed49e9573e0")
 	)
 	(label "PortC16"
-		(at 71.12 62.23 180)
+		(at 83.82 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "6b3de88d-3e5b-4917-819c-ef7c844e37ce")
 	)
@@ -11613,22 +11474,22 @@
 		(uuid "7458680e-fbc3-4ee9-8b81-c6abd4b1ace5")
 	)
 	(label "PortB14"
-		(at 29.21 99.06 180)
+		(at 41.91 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "749bb050-05b6-4c73-9532-0297092dffcf")
 	)
 	(label "PortB1"
-		(at 29.21 114.3 180)
+		(at 26.67 105.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "75999f29-a4cc-41bb-a165-6b5d835fca28")
 	)
@@ -11713,7 +11574,7 @@
 		(uuid "8206da7c-9a97-487d-9d11-b665b214dcd1")
 	)
 	(label "PortA8"
-		(at 29.21 69.85 180)
+		(at 34.29 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11793,7 +11654,7 @@
 		(uuid "8a799888-4888-4632-9d2b-b7b5f0ab4e57")
 	)
 	(label "PortA12"
-		(at 41.91 74.93 0)
+		(at 39.37 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11803,7 +11664,7 @@
 		(uuid "8a8bd421-8e6e-4bea-969e-40393422d956")
 	)
 	(label "PortA4"
-		(at 29.21 74.93 180)
+		(at 39.37 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11813,7 +11674,7 @@
 		(uuid "8a9667eb-1a17-478c-bb95-aa3bf39357f2")
 	)
 	(label "PortD6"
-		(at 83.82 113.03 0)
+		(at 81.28 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11873,7 +11734,7 @@
 		(uuid "9454021b-36c7-41ec-95da-34255f38e882")
 	)
 	(label "PortA13"
-		(at 41.91 77.47 0)
+		(at 41.91 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11883,7 +11744,7 @@
 		(uuid "956bd57c-787a-454d-b31d-a3a005db0c3c")
 	)
 	(label "PortD12"
-		(at 83.82 102.87 0)
+		(at 71.12 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11913,22 +11774,22 @@
 		(uuid "98d40a14-2632-4a07-b795-9d630c3347ac")
 	)
 	(label "PortB11"
-		(at 41.91 106.68 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "99069f86-addb-4933-96e4-013928a7373b")
-	)
-	(label "PortB16"
-		(at 29.21 96.52 180)
+		(at 34.29 118.11 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
+		)
+		(uuid "99069f86-addb-4933-96e4-013928a7373b")
+	)
+	(label "PortB16"
+		(at 44.45 105.41 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "9a664180-a385-4240-ac7a-5b1a175076f0")
 	)
@@ -11943,7 +11804,7 @@
 		(uuid "9aa1ac08-fee5-48ca-be83-1a107dbff455")
 	)
 	(label "PortD15"
-		(at 83.82 97.79 0)
+		(at 66.04 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11973,7 +11834,7 @@
 		(uuid "a11884e9-3b35-439a-a584-02bcb1ce46ef")
 	)
 	(label "PortA11"
-		(at 29.21 67.31 180)
+		(at 31.75 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12033,17 +11894,17 @@
 		(uuid "a4e9aacb-6aab-4645-883e-67c9937e3a60")
 	)
 	(label "PortB13"
-		(at 41.91 111.76 0)
+		(at 29.21 118.11 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a69a6b9c-1938-48b0-85bf-9bb7ce7ad794")
 	)
 	(label "PortA7"
-		(at 41.91 67.31 0)
+		(at 31.75 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12063,12 +11924,12 @@
 		(uuid "aa9dc02f-1e73-4b38-a494-bbbc8db6dca8")
 	)
 	(label "PortC3"
-		(at 71.12 77.47 180)
+		(at 68.58 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "acf7fcce-2f14-44c3-9b62-6bebfd29ed59")
 	)
@@ -12123,12 +11984,12 @@
 		(uuid "b784503c-004b-4e4d-9c5f-fa37a020f3ea")
 	)
 	(label "PortC1"
-		(at 71.12 80.01 180)
+		(at 66.04 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b7b695e6-74f7-4be5-aa30-4824c151578c")
 	)
@@ -12143,7 +12004,7 @@
 		(uuid "b986f4fa-27a4-496a-b392-68e4607a6709")
 	)
 	(label "PortD13"
-		(at 83.82 100.33 0)
+		(at 68.58 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12153,17 +12014,17 @@
 		(uuid "b9a1e570-7f25-4a69-8338-59a5c97932c2")
 	)
 	(label "PortC15"
-		(at 83.82 62.23 0)
+		(at 83.82 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ba90d6ae-bc9b-4a44-bea0-2e2a444bd50e")
 	)
 	(label "PortD8"
-		(at 71.12 105.41 180)
+		(at 73.66 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12183,7 +12044,7 @@
 		(uuid "bd2534de-cc25-48dc-b81e-9185477605f7")
 	)
 	(label "PortD3"
-		(at 71.12 113.03 180)
+		(at 81.28 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12193,12 +12054,12 @@
 		(uuid "bec50d3b-d0e5-4378-a97a-712768067062")
 	)
 	(label "PortC11"
-		(at 83.82 69.85 0)
+		(at 76.2 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "bf0d89aa-a223-48f6-ada4-8eb42b29f27d")
 	)
@@ -12223,7 +12084,7 @@
 		(uuid "c0df7517-f111-4646-ad81-d3e10e9f6e76")
 	)
 	(label "PortA10"
-		(at 41.91 72.39 0)
+		(at 36.83 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12233,12 +12094,12 @@
 		(uuid "c373bac4-1d08-4ec5-a16e-2d154160f6ba")
 	)
 	(label "PortC13"
-		(at 83.82 64.77 0)
+		(at 81.28 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "c4338dc4-428d-4df2-b583-c5b8b7df9aa1")
 	)
@@ -12263,7 +12124,7 @@
 		(uuid "c50f786d-fd4c-40e6-b157-dfcf7b73d322")
 	)
 	(label "PortD11"
-		(at 83.82 105.41 0)
+		(at 73.66 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12283,12 +12144,12 @@
 		(uuid "c6a2160a-2bfe-41a8-9770-76244ff322d3")
 	)
 	(label "PortB15"
-		(at 41.91 114.3 0)
+		(at 26.67 118.11 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "c7578948-734f-4096-a4a4-2791b09b62d3")
 	)
@@ -12393,12 +12254,12 @@
 		(uuid "daefa26d-51a8-4671-a078-704fd42bb5f6")
 	)
 	(label "PortB10"
-		(at 41.91 104.14 0)
+		(at 36.83 118.11 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "db338c65-10e3-476a-be1a-58f066275a53")
 	)
@@ -12433,7 +12294,7 @@
 		(uuid "dc754985-23b2-4ce0-9154-fb9faf493562")
 	)
 	(label "PortD5"
-		(at 71.12 107.95 180)
+		(at 76.2 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12453,12 +12314,12 @@
 		(uuid "e0d4b226-2897-4d55-ac72-453d44e98f3a")
 	)
 	(label "PortB6"
-		(at 41.91 99.06 0)
+		(at 41.91 118.11 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "e1a8089a-d9c2-4c0a-ad82-05393760f903")
 	)
@@ -12473,7 +12334,7 @@
 		(uuid "e2c0461d-2972-4551-8de6-27d3b48dc60c")
 	)
 	(label "PortD7"
-		(at 83.82 110.49 0)
+		(at 78.74 69.85 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12483,12 +12344,12 @@
 		(uuid "e3409a17-edcd-4837-bc63-f6625b16f91a")
 	)
 	(label "PortB7"
-		(at 41.91 101.6 0)
+		(at 39.37 118.11 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "e3590c39-cbca-4da9-a34d-ac094a174624")
 	)
@@ -12533,12 +12394,12 @@
 		(uuid "ea512e77-ed62-47a6-b30d-e7e04fc53a49")
 	)
 	(label "PortC14"
-		(at 71.12 64.77 180)
+		(at 81.28 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "ead64ca7-e6c7-4d72-aa1b-561a5a2d0940")
 	)
@@ -12583,12 +12444,12 @@
 		(uuid "f0a6a595-4a23-4608-93a3-68a13ca6586f")
 	)
 	(label "PortC6"
-		(at 83.82 77.47 0)
+		(at 68.58 119.38 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "f0b9e397-2d69-45bd-9804-0a94f4b8fcff")
 	)
@@ -12643,7 +12504,7 @@
 		(uuid "f48fa069-4309-4764-9f37-5f727202e81f")
 	)
 	(label "PortA1"
-		(at 29.21 80.01 180)
+		(at 44.45 82.55 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13454,111 +13315,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 157.48 104.14 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "02964518-d078-43cc-8116-ba14b1ea5e90")
-		(property "Reference" "C12"
-			(at 149.86 102.108 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0.1µF"
-			(at 149.098 105.156 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
-			(at 157.48 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 157.48 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Var" ""
-			(at 157.48 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "capacitor/THT/other"
-			(at 157.48 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed26c879-e3c8-4aaa-8279-26841a8fc179")
-		)
-		(pin "2"
-			(uuid "b22d07a9-4d36-4047-b6d8-f1a363308849")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_02x08_Odd_Even")
-		(at 34.29 69.85 0)
+		(at 34.29 77.47 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13569,7 +13327,7 @@
 		(fields_autoplaced yes)
 		(uuid "02b2cdac-53e9-4271-b629-8f63564fd44f")
 		(property "Reference" "J2"
-			(at 35.56 55.88 0)
+			(at 20.32 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13579,7 +13337,7 @@
 			)
 		)
 		(property "Value" "Conn_02x08_Odd_Even"
-			(at 35.56 58.42 0)
+			(at 22.86 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13589,7 +13347,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Horizontal"
-			(at 34.29 69.85 0)
+			(at 34.29 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13600,7 +13358,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 69.85 0)
+			(at 34.29 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13611,7 +13369,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 34.29 69.85 0)
+			(at 34.29 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13912,84 +13670,6 @@
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
 					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "+5V_5")
-		(lib_id "power:+5V")
-		(at 157.48 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e101ec8-f239-4f77-a4df-38f7c54c9423")
-		(property "Reference" "#PWR036"
-			(at 157.48 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 157.48 96.266 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 157.48 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "470a3d85-6e05-4ca2-9ea0-70a27b0cb503")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -15867,7 +15547,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x08_Odd_Even")
-		(at 76.2 105.41 0)
+		(at 73.66 77.47 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15878,7 +15558,7 @@
 		(fields_autoplaced yes)
 		(uuid "50b5118c-613d-4e09-960f-21417fbe636b")
 		(property "Reference" "J5"
-			(at 77.47 91.44 0)
+			(at 59.69 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15888,7 +15568,7 @@
 			)
 		)
 		(property "Value" "Conn_02x08_Odd_Even"
-			(at 77.47 93.98 0)
+			(at 62.23 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15898,7 +15578,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Horizontal"
-			(at 76.2 105.41 0)
+			(at 73.66 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15909,7 +15589,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 105.41 0)
+			(at 73.66 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15920,7 +15600,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 76.2 105.41 0)
+			(at 73.66 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17494,7 +17174,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x08_Odd_Even")
-		(at 76.2 69.85 0)
+		(at 76.2 111.76 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17505,7 +17185,7 @@
 		(fields_autoplaced yes)
 		(uuid "b3046034-698d-4293-8c9f-d778fe51f87a")
 		(property "Reference" "J4"
-			(at 77.47 55.88 0)
+			(at 90.17 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17515,7 +17195,7 @@
 			)
 		)
 		(property "Value" "Conn_02x08_Odd_Even"
-			(at 77.47 58.42 0)
+			(at 87.63 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17525,7 +17205,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Horizontal"
-			(at 76.2 69.85 0)
+			(at 76.2 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17536,7 +17216,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 76.2 69.85 0)
+			(at 76.2 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17547,7 +17227,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 76.2 69.85 0)
+			(at 76.2 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17747,7 +17427,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b50b471f-8392-4978-91ba-31b08ea952a4")
-		(property "Reference" "R8"
+		(property "Reference" "A0"
 			(at 141.732 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17822,7 +17502,7 @@
 		(instances
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "R8")
+					(reference "A0")
 					(unit 1)
 				)
 			)
@@ -17907,7 +17587,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x08_Odd_Even")
-		(at 34.29 104.14 0)
+		(at 36.83 110.49 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17918,7 +17598,7 @@
 		(fields_autoplaced yes)
 		(uuid "c4631e5a-2dd4-49f7-9f0e-cd0ddb030789")
 		(property "Reference" "J3"
-			(at 35.56 90.17 0)
+			(at 50.8 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17928,7 +17608,7 @@
 			)
 		)
 		(property "Value" "Conn_02x08_Odd_Even"
-			(at 35.56 92.71 0)
+			(at 48.26 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17938,7 +17618,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Horizontal"
-			(at 34.29 104.14 0)
+			(at 36.83 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17949,7 +17629,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 104.14 0)
+			(at 36.83 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17960,7 +17640,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 34.29 104.14 0)
+			(at 36.83 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18038,7 +17718,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c53e3f20-9ab8-4e4a-bcf7-697e204de88f")
-		(property "Reference" "R10"
+		(property "Reference" "A2"
 			(at 136.398 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18113,7 +17793,7 @@
 		(instances
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "R10")
+					(reference "A2")
 					(unit 1)
 				)
 			)
@@ -18211,7 +17891,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf2ff905-9629-4266-9789-d4b8c9bcd1d2")
-		(property "Reference" "R9"
+		(property "Reference" "A1"
 			(at 138.938 84.836 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18286,7 +17966,7 @@
 		(instances
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "R9")
+					(reference "A1")
 					(unit 1)
 				)
 			)
@@ -18991,83 +18671,6 @@
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
 					(reference "#PWR0122")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 157.48 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f60ea0b3-7d9c-46fd-83fa-43d641c51987")
-		(property "Reference" "#PWR037"
-			(at 157.48 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 157.48 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c9029f0f-80a2-40d3-a442-29d86b2836e3")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "#PWR037")
 					(unit 1)
 				)
 			)
