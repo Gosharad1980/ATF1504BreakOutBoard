@@ -1,21 +1,21 @@
-G04 #@! TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*
-G04 #@! TF.CreationDate,2026-09-30T22:44:10+02:00*
-G04 #@! TF.ProjectId,ATF1504BreakOutBoard,41544631-3530-4344-9272-65616b4f7574,rev?*
-G04 #@! TF.SameCoordinates,Original*
-G04 #@! TF.FileFunction,Profile,NP*
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*%
+%TF.CreationDate,2026-10-02T22:39:06+02:00*%
+%TF.ProjectId,ATF1504BreakOutBoard,41544631-3530-4344-9272-65616b4f7574,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.6) date 2026-09-30 22:44:10*
+G04 Created by KiCad (PCBNEW 10.0.6) date 2026-10-02 22:39:06*
 %MOMM*%
 %LPD*%
 G01*
 G04 APERTURE LIST*
-G04 #@! TA.AperFunction,Profile*
+%TA.AperFunction,Profile*%
 %ADD10C,0.100000*%
-G04 #@! TD*
-G04 #@! TA.AperFunction,Profile*
+%TD*%
+%TA.AperFunction,Profile*%
 %ADD11C,0.120000*%
-G04 #@! TD*
+%TD*%
 G04 APERTURE END LIST*
 D10*
 X107314999Y-45402500D02*
@@ -142,6 +142,7 @@ X202247499Y-134619999I-952499J0D01*
 G01*
 X203199999Y-133667500D02*
 X203199999Y-99504500D01*
+%TO.C,SW1*%
 D11*
 X195631024Y-61250512D02*
 G75*
@@ -163,4 +164,5 @@ G75*
 G02*
 X195631025Y-73369488I781025J0D01*
 G01*
+%TD*%
 M02*
