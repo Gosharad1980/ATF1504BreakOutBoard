@@ -10724,7 +10724,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "02b2cdac-53e9-4271-b629-8f63564fd44f")
 		(property "Reference" "J2"
 			(at 21.59 46.99 0)
@@ -10771,6 +10770,27 @@
 		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 35.56 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 35.56 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Var" "PLCC FULL,PLCC84(+m1) PLCC44(+m2)"
+			(at 50.8 48.006 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11085,7 +11105,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "107d6ce1-379c-4c3c-adae-62b5c583c381")
 		(property "Reference" "U2"
 			(at 257.4641 180.34 0)
@@ -11142,9 +11161,8 @@
 				)
 			)
 		)
-		(property "Var" "PLCC 44(+!)"
-			(at 255.27 208.28 0)
-			(hide yes)
+		(property "Var" "PLCC FULL,PLCC44(+!)"
+			(at 239.268 180.594 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11670,6 +11688,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "capacitor/THT/other"
+			(at 273.05 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aa574f8e-f88c-4d39-91b6-be25e999590a")
 		)
@@ -11895,6 +11924,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 283.21 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "capacitor/THT/other"
 			(at 283.21 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -12284,6 +12324,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 125.73 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "capacitor/THT/other"
 			(at 125.73 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12782,7 +12833,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "50b5118c-613d-4e09-960f-21417fbe636b")
 		(property "Reference" "J5"
 			(at 60.96 46.99 0)
@@ -12829,6 +12879,27 @@
 		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 74.93 48.26 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 74.93 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Var" "PLCC FULL,PLCC84(+m1) PLCC44(+m2)"
+			(at 90.17 48.768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13027,6 +13098,17 @@
 			)
 		)
 		(property "Description" "Atmel 10-pin JTAG connector"
+			(at 265.43 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
 			(at 265.43 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -13372,6 +13454,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 124.46 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "d3e2e046-8573-499e-a0ae-36c98b8d5479")
 		)
@@ -13540,9 +13633,8 @@
 				)
 			)
 		)
-		(property "Var" "PLCC 84(+!)"
-			(at 163.83 210.82 0)
-			(hide yes)
+		(property "Var" "PLCC FULL,PLCC84(+!)"
+			(at 122.174 173.736 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14203,6 +14295,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "capacitor/THT/other"
+			(at 262.89 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4e0e7ba2-638d-4b4e-9e93-f95c64e4a707")
 		)
@@ -14305,7 +14408,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b3046034-698d-4293-8c9f-d778fe51f87a")
 		(property "Reference" "J4"
 			(at 90.17 93.98 0)
@@ -14352,6 +14454,27 @@
 		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 76.2 92.71 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 76.2 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Var" "PLCC FULL,PLCC84(+m1) PLCC44(+m2)"
+			(at 60.452 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14596,7 +14719,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c4631e5a-2dd4-49f7-9f0e-cd0ddb030789")
 		(property "Reference" "J3"
 			(at 50.8 92.71 0)
@@ -14643,6 +14765,27 @@
 		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 36.83 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "connector/pin_header_socket"
+			(at 36.83 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Var" "PLCC FULL,PLCC84(+m1) PLCC44(+m2)"
+			(at 21.59 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14856,6 +14999,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 292.1 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "capacitor/THT/other"
 			(at 292.1 271.78 0)
 			(hide yes)
 			(show_name no)
@@ -15340,6 +15494,17 @@
 			)
 		)
 		(property "Description" "16-bit I/O expander, I2C, interrupts, w pull-ups, SPDIP-28"
+			(at 163.83 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 163.83 54.61 0)
 			(hide yes)
 			(show_name no)
