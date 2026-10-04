@@ -6347,12 +6347,6 @@
 		(uuid "2135ce01-b8dd-44e8-bebc-879f2270b621")
 	)
 	(junction
-		(at 236.22 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2b4a338d-f678-427f-bc2e-71817c06d86a")
-	)
-	(junction
 		(at 283.21 276.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6375,12 +6369,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "56890f58-177b-4b73-bea4-a5ec8a354ef1")
-	)
-	(junction
-		(at 236.22 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "747aab77-f682-43c3-bb3e-d2e0f7eee01d")
 	)
 	(junction
 		(at 54.61 210.82)
@@ -6442,19 +6430,9 @@
 		(color 0 0 0 0)
 		(uuid "f7daf51a-f408-44d5-92d4-e1ca18121fa2")
 	)
-	(junction
-		(at 238.76 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f833ca0b-eed3-4833-a045-6d6215c0c978")
-	)
 	(no_connect
 		(at 146.05 49.53)
 		(uuid "14d33747-d655-432d-939e-9db9bba40591")
-	)
-	(no_connect
-		(at 224.79 104.14)
-		(uuid "35f8b167-f0f3-4415-8725-433a3cb2227b")
 	)
 	(no_connect
 		(at 36.83 185.42)
@@ -6481,8 +6459,16 @@
 		(uuid "b461433a-f2a1-42c6-ae9e-876511106d15")
 	)
 	(no_connect
+		(at 252.73 104.14)
+		(uuid "c3654565-8c93-4fb6-b536-9510aa6e003d")
+	)
+	(no_connect
 		(at 36.83 167.64)
 		(uuid "ce9259c8-abab-45f1-a8e6-cdfc83205b2c")
+	)
+	(no_connect
+		(at 252.73 101.6)
+		(uuid "f5db34a1-f742-4710-8b41-278dc05e7218")
 	)
 	(wire
 		(pts
@@ -6533,16 +6519,6 @@
 			(type default)
 		)
 		(uuid "06cb201e-b0fd-4a72-b8ea-545f2986db3d")
-	)
-	(wire
-		(pts
-			(xy 224.79 104.14) (xy 236.22 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "09ce3271-01a9-4e2b-8342-5e892c12f00b")
 	)
 	(wire
 		(pts
@@ -6633,16 +6609,6 @@
 			(type default)
 		)
 		(uuid "189475b8-f077-45a8-a12f-3d59ff0949b8")
-	)
-	(wire
-		(pts
-			(xy 238.76 88.9) (xy 238.76 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a1aa831-dab6-4d05-8e39-63159a0ab220")
 	)
 	(wire
 		(pts
@@ -6746,16 +6712,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 100.33) (xy 236.22 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30d1ea36-b816-4024-9577-7d045c4fe79d")
-	)
-	(wire
-		(pts
 			(xy 77.47 170.18) (xy 80.01 170.18)
 		)
 		(stroke
@@ -6856,6 +6812,16 @@
 	)
 	(wire
 		(pts
+			(xy 181.61 34.29) (xy 196.85 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "533678c1-2bcb-473c-9208-a7f13fd63e12")
+	)
+	(wire
+		(pts
 			(xy 267.97 90.17) (xy 267.97 93.98)
 		)
 		(stroke
@@ -6883,26 +6849,6 @@
 			(type default)
 		)
 		(uuid "565cbc66-8eac-4836-9cd1-0bbc8a5c88c0")
-	)
-	(wire
-		(pts
-			(xy 236.22 86.36) (xy 236.22 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58adf519-a172-4e30-a70e-9fb7db41df87")
-	)
-	(wire
-		(pts
-			(xy 238.76 95.25) (xy 238.76 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60441820-afe3-4533-980a-cf729d564b1a")
 	)
 	(wire
 		(pts
@@ -7066,16 +7012,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 104.14) (xy 252.73 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83e1bd27-4b0f-4ca9-9574-eb4986a1583e")
-	)
-	(wire
-		(pts
 			(xy 262.89 266.7) (xy 262.89 269.24)
 		)
 		(stroke
@@ -7136,16 +7072,6 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 88.9) (xy 236.22 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e0efaa6-e775-4e32-85ac-0ef31d32ed98")
-	)
-	(wire
-		(pts
 			(xy 273.05 266.7) (xy 273.05 269.24)
 		)
 		(stroke
@@ -7173,6 +7099,16 @@
 			(type default)
 		)
 		(uuid "951599a6-0c6b-4e87-af00-7186cd0a862a")
+	)
+	(wire
+		(pts
+			(xy 181.61 64.77) (xy 196.85 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95bfede5-b8fe-46f8-9aca-15b9fc9a7fa9")
 	)
 	(wire
 		(pts
@@ -7366,26 +7302,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 64.77) (xy 196.85 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1cbbeae-4a29-4770-a05f-1b20a0f02529")
-	)
-	(wire
-		(pts
-			(xy 236.22 88.9) (xy 238.76 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2566511-7014-48f7-a8d3-34f931ede477")
-	)
-	(wire
-		(pts
 			(xy 283.21 276.86) (xy 292.1 276.86)
 		)
 		(stroke
@@ -7483,16 +7399,6 @@
 			(type default)
 		)
 		(uuid "c1a7d4b7-ddba-46ab-bcab-aa47c58140a7")
-	)
-	(wire
-		(pts
-			(xy 224.79 101.6) (xy 252.73 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c38210e1-7417-48bd-a4da-767f14b97ba4")
 	)
 	(wire
 		(pts
@@ -7813,16 +7719,6 @@
 			(type default)
 		)
 		(uuid "fe21b017-bb43-4598-8a38-5a77ec27b575")
-	)
-	(wire
-		(pts
-			(xy 181.61 34.29) (xy 196.85 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff348ed3-0d7d-4792-ad1b-b5a49bd336a9")
 	)
 	(label "PortA1"
 		(at 129.54 210.82 180)
@@ -8154,6 +8050,16 @@
 		)
 		(uuid "22d063ac-8f51-48c9-9d54-74a601b04ee5")
 	)
+	(label "PortD14"
+		(at 196.85 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2334b066-96fa-4568-add1-db5d0362ecb3")
+	)
 	(label "PortB1"
 		(at 196.85 52.07 0)
 		(effects
@@ -8323,6 +8229,16 @@
 			(justify left bottom)
 		)
 		(uuid "368b7df6-cfaa-4d76-a291-e77808c78fc8")
+	)
+	(label "PortC1"
+		(at 196.85 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36e32c3d-7ad1-4ea4-ab36-2c8c0cb3c65f")
 	)
 	(label "PortC7"
 		(at 71.12 100.33 270)
@@ -8874,16 +8790,6 @@
 		)
 		(uuid "76b84b50-e4b6-46c6-bf01-3fe32280df71")
 	)
-	(label "PortA8"
-		(at 196.85 34.29 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "78b850ed-a2d3-4f34-a436-102101f88923")
-	)
 	(label "A11"
 		(at 181.61 74.93 0)
 		(effects
@@ -8953,16 +8859,6 @@
 			(justify right bottom)
 		)
 		(uuid "82f221f4-6f46-49eb-a858-724ce0512ed4")
-	)
-	(label "PortB16"
-		(at 196.85 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8333a9dc-ea95-41b3-acc7-0656aacfb494")
 	)
 	(label "PortC3"
 		(at 171.45 245.11 270)
@@ -10286,30 +10182,6 @@
 			)
 		)
 	)
-	(global_label "VccT_JTAG"
-		(shape input)
-		(at 236.22 86.36 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "733b1289-f38c-4294-b66f-9df61f33c7b0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.22 73.88 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "JTAG_TDO"
 		(shape input)
 		(at 26.67 193.04 180)
@@ -10526,30 +10398,6 @@
 			)
 		)
 	)
-	(global_label "~{Reset}"
-		(shape input)
-		(at 224.79 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e2f65a46-fbee-492c-a21b-0146889966d0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 216.6038 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "PreScaler2"
 		(shape output)
 		(at 181.61 39.37 0)
@@ -10739,98 +10587,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 236.22 97.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "011b6f38-22a0-4c4d-90ef-dde202f7ebd9")
-		(property "Reference" "JTAG2"
-			(at 238.252 99.314 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 237.998 97.282 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
-			(at 236.22 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 236.22 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 236.22 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "resistor/THT"
-			(at 236.22 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4f5f8e2a-dd47-4d00-99c0-067b9e586e4d")
-		)
-		(pin "2"
-			(uuid "505d745e-d9dc-4c50-83a3-4059b82028e4")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "JTAG2")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -14252,98 +14008,6 @@
 			(project "ATF1504BreakOutBoard"
 				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
 					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 238.76 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a0d3529f-823a-4477-9161-d063473a4d19")
-		(property "Reference" "JTAG1"
-			(at 240.792 94.234 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10K"
-			(at 240.538 92.202 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
-			(at 238.76 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 238.76 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "resistor/THT"
-			(at 238.76 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "76648344-8985-4b5e-96a9-835a027b3764")
-		)
-		(pin "2"
-			(uuid "7537af8f-01d2-493f-9166-5723286889b4")
-		)
-		(instances
-			(project "ATF1504BreakOutBoard"
-				(path "/b26d10c1-0874-459a-80a4-e525262e670c"
-					(reference "JTAG1")
 					(unit 1)
 				)
 			)
