@@ -548,7 +548,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "plot-gerbers",
+      "plot": "ATF1504BreakOutBoard-gerbers",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

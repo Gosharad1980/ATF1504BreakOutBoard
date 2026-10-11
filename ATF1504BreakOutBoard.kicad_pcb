@@ -128,7 +128,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "plot-gerbers")
+			(outputdirectory "ATF1504BreakOutBoard-gerbers")
 		)
 	)
 	(footprint "Package_LCC:PLCC-84_THT-Socket"
@@ -14644,18 +14644,6 @@
 		)
 		(layer "User.1")
 		(uuid "c146b267-3c66-4ecb-8c48-90f08dc9a582")
-	)
-	(gr_text "JLCJLCJLCJLC"
-		(at 130.175 92.71 90)
-		(layer "F.SilkS")
-		(uuid "e095ffa8-e44e-4e8d-a1db-bc5ba8eb42fa")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
 	)
 	(gr_text "+5V\n\n+3.3V\n\nJTAG"
 		(at 197.485 73.025 0)
