@@ -6435,8 +6435,20 @@
 		(uuid "14d33747-d655-432d-939e-9db9bba40591")
 	)
 	(no_connect
+		(at 36.83 195.58)
+		(uuid "358f6c3b-61a4-4adc-9317-22293a81d8e9")
+	)
+	(no_connect
+		(at 36.83 190.5)
+		(uuid "39d1088b-4663-43d7-882b-785c2a281303")
+	)
+	(no_connect
 		(at 36.83 185.42)
 		(uuid "479a0820-54db-4365-9cee-6ee81ca9a140")
+	)
+	(no_connect
+		(at 36.83 187.96)
+		(uuid "794bd55a-3bbc-4cdb-a49d-af335da923c3")
 	)
 	(no_connect
 		(at 80.01 170.18)
@@ -6465,6 +6477,10 @@
 	(no_connect
 		(at 36.83 167.64)
 		(uuid "ce9259c8-abab-45f1-a8e6-cdfc83205b2c")
+	)
+	(no_connect
+		(at 36.83 193.04)
+		(uuid "f02e5ae3-d432-4a8e-b924-fb99249a596f")
 	)
 	(no_connect
 		(at 252.73 101.6)
@@ -6549,16 +6565,6 @@
 			(type default)
 		)
 		(uuid "0c977d45-ae77-46d8-9ae1-aeab674bf0ad")
-	)
-	(wire
-		(pts
-			(xy 26.67 187.96) (xy 39.37 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11a85173-ea25-4f52-bf8c-b55854f628f1")
 	)
 	(wire
 		(pts
@@ -6692,6 +6698,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 193.04) (xy 36.83 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c5e21e2-3a45-4a82-8976-7c2dab0657a4")
+	)
+	(wire
+		(pts
 			(xy 148.59 165.1) (xy 148.59 176.53)
 		)
 		(stroke
@@ -6769,6 +6785,16 @@
 			(type default)
 		)
 		(uuid "424c03db-8b00-4ce8-9079-38758541e3cc")
+	)
+	(wire
+		(pts
+			(xy 39.37 190.5) (xy 36.83 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b40a625-3303-42a0-acc9-a97088649d60")
 	)
 	(wire
 		(pts
@@ -7192,16 +7218,6 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 190.5) (xy 39.37 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a26537a6-3d33-4326-af49-88e0b2957dce")
-	)
-	(wire
-		(pts
 			(xy 50.8 210.82) (xy 54.61 210.82)
 		)
 		(stroke
@@ -7282,16 +7298,6 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 195.58) (xy 39.37 195.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afe84f02-48c1-495a-873f-a39ac19fdb2f")
-	)
-	(wire
-		(pts
 			(xy 161.29 245.11) (xy 161.29 254)
 		)
 		(stroke
@@ -7322,6 +7328,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 195.58) (xy 36.83 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b47fba07-5095-4723-bdbf-656f2a34e8a1")
+	)
+	(wire
+		(pts
 			(xy 68.58 236.22) (xy 71.12 236.22)
 		)
 		(stroke
@@ -7349,16 +7365,6 @@
 			(type default)
 		)
 		(uuid "b91d61b8-6763-477e-beb7-a1715d66eeac")
-	)
-	(wire
-		(pts
-			(xy 26.67 193.04) (xy 39.37 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b975f1ba-0d39-41ed-bd98-6d56db897563")
 	)
 	(wire
 		(pts
@@ -7539,6 +7545,16 @@
 			(type default)
 		)
 		(uuid "e9652b37-8757-4f0a-b70c-42e9fe2844e7")
+	)
+	(wire
+		(pts
+			(xy 39.37 187.96) (xy 36.83 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9e8997a-54e8-4e82-82b2-e4ab98472e77")
 	)
 	(wire
 		(pts
@@ -8510,16 +8526,6 @@
 		)
 		(uuid "55d07079-2257-4234-be49-29a21df85878")
 	)
-	(label "PortC16"
-		(at 36.83 195.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "57750b92-881e-4bd1-823f-e298d00776b0")
-	)
 	(label "PortB16"
 		(at 250.19 109.22 180)
 		(effects
@@ -9130,16 +9136,6 @@
 		)
 		(uuid "a19fcd9c-c9f8-4677-95fc-d2a286747885")
 	)
-	(label "PortD8"
-		(at 36.83 193.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a2e8002d-a411-4c5f-b422-d0c4598ed04e")
-	)
 	(label "A6"
 		(at 181.61 62.23 0)
 		(effects
@@ -9289,16 +9285,6 @@
 			(justify left bottom)
 		)
 		(uuid "b7b695e6-74f7-4be5-aa30-4824c151578c")
-	)
-	(label "PortB16"
-		(at 36.83 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b91b19a6-ce4a-4977-805d-711d712645cd")
 	)
 	(label "PortA2"
 		(at 129.54 208.28 180)
@@ -9720,16 +9706,6 @@
 		)
 		(uuid "eb02be0f-5fb4-4d37-bf28-7c6d1a047d0b")
 	)
-	(label "PortA8"
-		(at 36.83 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "edbe011f-160f-41c3-b752-08e480d9e262")
-	)
 	(label "PortB3"
 		(at 240.03 215.9 180)
 		(effects
@@ -9869,30 +9845,6 @@
 			(justify left bottom)
 		)
 		(uuid "fff9e01a-1c0c-4e20-8077-623234671760")
-	)
-	(global_label "JTAG_TDI"
-		(shape output)
-		(at 26.67 190.5 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0135bfa2-960f-4cbf-8c43-f16b129ca0ab")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 15.581 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 	)
 	(global_label "~{Reset}"
 		(shape input)
@@ -10182,30 +10134,6 @@
 			)
 		)
 	)
-	(global_label "JTAG_TDO"
-		(shape input)
-		(at 26.67 193.04 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "911abf5c-7a60-446e-8ecd-f0817ee36991")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 14.8553 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "VccT_JTAG"
 		(shape input)
 		(at 267.97 90.17 90)
@@ -10315,30 +10243,6 @@
 		(uuid "adab8431-2a0e-4836-903c-7bd85c5d8afd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 212.9149 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "JTAG_TCK"
-		(shape output)
-		(at 26.67 195.58 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "dc9f08cf-06aa-493b-876e-600f76120e11")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 14.9158 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10483,30 +10387,6 @@
 		(uuid "eb27e08b-1f15-4bd1-aed9-b04f0b2178fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 213.0358 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "JTAG_TMS"
-		(shape output)
-		(at 26.67 187.96 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f3dfb428-6bbf-4eb8-b0ea-6f9c9537b685")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 14.7949 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
