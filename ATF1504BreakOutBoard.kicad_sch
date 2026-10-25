@@ -8127,7 +8127,7 @@
 		(uuid "2760e23c-1c66-4695-9bed-c9b8ad7a5b94")
 	)
 	(label "ADR0"
-		(at 134.62 69.85 0)
+		(at 134.62 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8357,7 +8357,7 @@
 		(uuid "438dd489-eaf8-4986-a452-20fb0810da57")
 	)
 	(label "ADR2"
-		(at 134.62 74.93 0)
+		(at 134.62 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -14206,7 +14206,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 144.78 80.01 0)
+		(at 139.7 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14216,7 +14216,7 @@
 		(dnp no)
 		(uuid "b50b471f-8392-4978-91ba-31b08ea952a4")
 		(property "Reference" "A0"
-			(at 146.812 81.534 0)
+			(at 141.732 94.234 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14227,7 +14227,7 @@
 			)
 		)
 		(property "Value" "2.2K"
-			(at 146.558 79.502 0)
+			(at 141.478 92.202 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14238,7 +14238,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
-			(at 144.78 80.01 0)
+			(at 139.7 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14249,7 +14249,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 80.01 0)
+			(at 139.7 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14260,7 +14260,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 144.78 80.01 0)
+			(at 139.7 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14271,7 +14271,7 @@
 			)
 		)
 		(property "KiLib_Generator" "resistor/THT"
-			(at 144.78 80.01 0)
+			(at 139.7 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14517,7 +14517,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 139.7 92.71 0)
+		(at 144.78 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14527,7 +14527,7 @@
 		(dnp no)
 		(uuid "c53e3f20-9ab8-4e4a-bcf7-697e204de88f")
 		(property "Reference" "A2"
-			(at 141.478 93.98 0)
+			(at 146.558 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14538,7 +14538,7 @@
 			)
 		)
 		(property "Value" "2.2K"
-			(at 141.478 91.948 0)
+			(at 146.558 79.248 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14549,7 +14549,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
-			(at 139.7 92.71 0)
+			(at 144.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14560,7 +14560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 92.71 0)
+			(at 144.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14571,7 +14571,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 139.7 92.71 0)
+			(at 144.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14582,7 +14582,7 @@
 			)
 		)
 		(property "KiLib_Generator" "resistor/THT"
-			(at 139.7 92.71 0)
+			(at 144.78 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
