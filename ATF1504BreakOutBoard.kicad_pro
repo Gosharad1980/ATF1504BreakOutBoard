@@ -495,6 +495,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -692,7 +693,7 @@
         "uuid": "b26d10c1-0874-459a-80a4-e525262e670c"
       }
     ],
-    "used_designators": "#PWR1-6,#PWR8,#PWR19-21,#PWR32-33,#PWR36-37,#PWR58-63,#PWR112-123,D1,PCIe_CAN_1,U1,U4-19,ADRSW1,DS1-2,PCIe_SPI_1,RN1-2,R2R_1,R1k_network_2-8,SW1-2,#FLG105-106,R8-11,J2-9,C1,C12,IC1,TP_A1-12,TP_PS1-3,TP_~{CntEN}1,NOMCT16033300ZT1,JP1,A3-4,JTAG2-5",
+    "used_designators": "#FLG105-106,#PWR1-6,#PWR8,#PWR19-21,#PWR32-33,#PWR36-37,#PWR58-63,#PWR112-123,A3-4,ADRSW1,C1,C12,D1,DS1-2,IC1,J2-9,JP1,JTAG2-5,NOMCT16033300ZT1,PCIe_CAN_1,PCIe_SPI_1,R8-11,R1k_network_2-8,R2R_1,RN1-2,SW1-2,TP_A1-12,TP_PS1-3,TP_~{CntEN}1,U1,U4-19",
     "variants": []
   },
   "sheets": [
