@@ -12101,6 +12101,16 @@
 				)
 			)
 		)
+		(property "Var" "MCP23017 Yes(+!) No(-!)"
+			(at 131.318 47.244 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "65cdd4dc-8ff2-44ba-9e2a-33e8e4d4a0d7")
 		)
@@ -13155,7 +13165,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7a56e5a3-b849-41af-a932-122d133e5328")
 		(property "Reference" "J6"
 			(at 125.73 63.5 0)
@@ -13213,6 +13222,16 @@
 		(property "KiLib_Generator" "connector/pin_header_socket"
 			(at 124.46 72.39 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Var" "MCP23017 Yes(+!) No(-!)"
+			(at 123.952 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14281,6 +14300,17 @@
 				)
 			)
 		)
+		(property "Var" "MCP23017 Yes(+!) No(-!)"
+			(at 139.7 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bfaa651e-934c-43a9-bf89-98d7728678eb")
 		)
@@ -14592,6 +14622,17 @@
 				)
 			)
 		)
+		(property "Var" "MCP23017 Yes(+!) No(-!)"
+			(at 144.78 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dcb55d1a-5a22-4b73-b5c4-3b83e04d1d6c")
 		)
@@ -14768,6 +14809,16 @@
 		(property "KiLib_Generator" "resistor/THT"
 			(at 142.24 86.36 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Var" "MCP23017 Yes(+!) No(-!)"
+			(at 142.748 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15171,6 +15222,16 @@
 		(property "KiLib_Generator" "package/DIP/legacy"
 			(at 163.83 54.61 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Var" "MCP23017 Yes(+!) No(-!)"
+			(at 145.542 27.178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
