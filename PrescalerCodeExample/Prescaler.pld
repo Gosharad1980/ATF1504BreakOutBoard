@@ -1,0 +1,80 @@
+Name     Prescaler ;
+PartNo   ATF1504AS;
+Date     11/19/2026, 12:12:48 AM ;
+Revision 01 ;
+Designer 44895f1f4d303561db5abf6241bedbcf7b6b7b3f9bc98f67f57f502b312eeff1 ;
+Company   ;
+Assembly None ;
+Location  ;
+Device   f1504ispplcc44;
+
+/* Custom Cupl code below */
+
+/* JTAG Pins PLCC44 package
+ TDI  Pin7   MC4
+ TDO  Pin38  MC20
+ TMS  Pin13  MC9
+ TCK  Pin32  MC25
+*/
+
+PROPERTY ATMEL {POWER_RESET = OFF};
+PROPERTY ATMEL {PIN_KEEP = ON};
+PROPERTY ATMEL {PREASSIGN = KEEP};
+PROPERTY ATMEL {JTAG=ON};   /* We are NOT using all the pins */
+PIN     1       =       GCLR;
+PIN     44      =       ForceJTAGVpp;
+PIN     43      =       GCLK1;
+
+/*
+ * Inputs:  define inputs to build simple gates from
+ */
+
+Pin 40 = MCP23017_PrSc0;
+Pin  6 = MCP23017_PrSc1;
+Pin  5 = MCP23017_PrSc2;
+
+Pin  4 = nCE;
+
+Pin 18 = A0;
+Pin 19 = A1;
+Pin 20 = A2;
+Pin 21 = A3;
+Pin 17 = A4;
+Pin 16 = A5;
+Pin 14 = A6;
+Pin 24 = A7;
+Pin 12 = A8;
+Pin 11 = A9;
+Pin  9 = A10;
+Pin  8 = A11;
+
+Node [PsCnt11..0];
+FIELD PRESCALER = [PsCnt11..0];
+
+Node [PS2..0];
+FIELD SelFreq = [PS2..0];
+/*
+ * Outputs:  define outputs as active HI levels
+ *
+ */
+
+Pin 28 = Clock_loc;
+
+/*
+ * Logic:  examples of simple gates expressed in CUPL
+ */
+
+SelFreq.le = GCLK1.io;
+SelFreq.l = [MCP23017_PrSc2..0].io;
+
+PRESCALER.t  = 'b'111111111111;
+PRESCALER.ck = [!PsCnt10, !PsCnt9, !PsCnt8, !PsCnt7, !PsCnt6, !PsCnt5, !PsCnt4, !PsCnt3, !PsCnt2, !PsCnt1, !PsCnt0, !GCLK1.io];
+
+Clock_loc = SelFreq:'b'000 & GCLK1	/* divide by 1 */
+		# SelFreq:'b'001 & PsCnt0	/* divide by 2 */
+		# SelFreq:'b'010 & PsCnt2	/* divide by 8 */
+		# SelFreq:'b'011 & PsCnt3	/* divide by 16 */
+		# SelFreq:'b'100 & PsCnt5	/* divide by 64 */
+		# SelFreq:'b'101 & PsCnt7	/* divide by 256 */
+		# SelFreq:'b'110 & PsCnt9	/* divide by 1024 */
+		# SelFreq:'b'111 & PsCnt11;	/* divide by 4096 */

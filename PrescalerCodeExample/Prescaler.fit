@@ -1,0 +1,415 @@
+Atmel ATF1504 Fitter Version 1918 ,running Wed Dec 09 20:58:03 2026
+
+
+
+
+fit1504 .\Prescaler.tt2
+
+****** Initial fitting strategy and property ******
+ Netlist_in_file = Prescaler.tt2
+ Netlist_out_file = Prescaler.tt3
+ Jedec_file = Prescaler.jed
+ Vector_file = Prescaler.tmv
+ verilog_file = Prescaler.vt
+ Log_file = Prescaler.fit
+ Device_name = PLCC44
+ Tech_name = ATF1504AS 
+ Package_type = PLCC
+ Preassignment = keep 
+ Security_mode = OFF
+ Pin-Keeper = ON
+ supporter = CUPL
+ optimize = ON
+ Xor_synthesis = OFF
+ Foldback_logic = OFF
+ Cascade_logic = OFF
+ Output_fast = ON
+ SSTL_input = off
+ *******************************
+ Power down pin 1 = OFF
+ Power down pin 2 = OFF
+ power_reset = OFF
+ JTAG = ON
+ TDI pullup = OFF
+ TMS pullup = OFF
+ MC_power = OFF
+ Open_collector = OFF
+ ITD0 = ON
+ ITD1 = ON
+ ITD2 = ON
+ Fast_inlatch = off
+ Latch_synthesis = off 
+ Push_gate = on 
+ Verilog_sim = off 
+ VHDL_sim = off 
+ Out_Edif = off 
+ Logic Doubling = off 
+ ****** End of fitting strategy and property ******
+---------------------------------------------------------
+ Fitter_Pass 1, Preassign = KEEP, LOGIC_DOUBLING : OFF 
+ ... 
+## ERROR : Bad user pin assignment : 60
+ ## ERROR : Bad user pin assignment 
+---------------------------------------------------------
+ Fitter_Pass 2, Preassign = KEEP, NODE ASSIGN : OFF 
+ ... 
+
+Performing global Output Enable pin assignments ...
+
+Performing global pin assignments ...
+--------------------------------------
+
+
+
+Final global control pins assignment (if applicable)...
+-------------------------------------------------------
+GCLK1 assigned to pin  43
+
+
+
+Performing input pin pre-assignments ...
+------------------------------------
+GCLK1 assigned to pin  43
+
+Attempt to place floating signals ...
+------------------------------------
+PsCnt0 is placed at feedback node 601 (MC 1)
+PsCnt7 is placed at feedback node 602 (MC 2)
+PsCnt11 is placed at feedback node 603 (MC 3)
+PsCnt10 is placed at feedback node 604 (MC 4)
+PsCnt9 is placed at feedback node 605 (MC 5)
+PsCnt6 is placed at feedback node 606 (MC 6)
+PsCnt5 is placed at feedback node 607 (MC 7)
+TDI is placed at pin 7 (MC 8)
+PsCnt4 is placed at feedback node 608 (MC 8)
+PsCnt3 is placed at feedback node 609 (MC 9)
+PsCnt2 is placed at feedback node 610 (MC 10)
+MCP23017_PrSc1 is placed at pin 6 (MC 11)
+PsCnt1 is placed at feedback node 611 (MC 11)
+Clock_in is placed at feedback node 612 (MC 12)
+PS2 is placed at feedback node 613 (MC 13)
+MCP23017_PrSc2 is placed at pin 5 (MC 14)
+PS1 is placed at feedback node 614 (MC 14)
+PS0 is placed at feedback node 615 (MC 15)
+PsCnt8 is placed at feedback node 616 (MC 16)
+TMS is placed at pin 13 (MC 32)
+Clock_loc is placed at pin 28 (MC 40)
+TCK is placed at pin 32 (MC 48)
+TDO is placed at pin 38 (MC 56)
+MCP23017_PrSc0 is placed at pin 40 (MC 62)
+
+                     M  M                          M  
+                     C  C                          C  
+                     P  P                          P  
+                     2  2                          2  
+                     3  3                          3  
+                     0  0                          0  
+                     1  1                          1  
+                     7  7                          7  
+                     _  _                          _  
+                     P  P                 G        P  
+                     r  r                 C        r  
+                     S  S     V           L  G     S  
+                     c  c  N  C  N  N  N  K  N  N  c  
+                     1  2  C  C  C  C  C  1  D  C  0  
+                 +------------------------------------+
+                 |   6  5  4  3  2  1 44 43 42 41 40  |
+              TDI| 7                               39 |NC
+               NC| 8                               38 |TDO
+               NC| 9                               37 |NC
+              GND| 10                              36 |NC
+               NC| 11            ATF1504           35 |VCC
+               NC| 12         44-Lead PLCC         34 |NC
+              TMS| 13                              33 |NC
+               NC| 14                              32 |TCK
+              VCC| 15                              31 |NC
+               NC| 16                              30 |GND
+               NC| 17                              29 |NC
+                 |  18 19 20 21 22 23 24 25 26 27 28  |
+                 +------------------------------------+
+                     N  N  N  N  G  V  N  N  N  N  C  
+                     C  C  C  C  N  C  C  C  C  C  l  
+                                 D  C              o  
+                                                   c  
+                                                   k  
+                                                   _  
+                                                   l  
+                                                   o  
+                                                   c  
+
+
+
+
+VCC = Supply Voltage pin for the device core
+
+GND = GND pin which must be connected to ground
+
+TMS,TDI,TDO,TDI = JTAG pins reserved for JTAG interface
+
+NC = Unused I/O pins which must be unconnected on the board
+
+Universal-Interconnect-Multiplexer assignments
+------------------------------------------------
+FanIn assignment for block A [15]
+{
+GCLK1,
+MCP23017_PrSc1,MCP23017_PrSc0,MCP23017_PrSc2,
+PsCnt7,PsCnt2,PsCnt3,PsCnt0,PsCnt1,PsCnt10,PsCnt6,PsCnt5,PsCnt9,PsCnt8,PsCnt4,
+}
+Multiplexer assignment for block A
+PsCnt7			(MC2	FB)  : MUX 0		Ref (A2fb)
+PsCnt2			(MC9	FB)  : MUX 1		Ref (A10fb)
+PsCnt3			(MC8	FB)  : MUX 3		Ref (A9fb)
+MCP23017_PrSc1		(MC14	P)   : MUX 6		Ref (A11p)
+PsCnt0			(MC1	FB)  : MUX 8		Ref (A1fb)
+PsCnt1			(MC10	FB)  : MUX 11		Ref (A11fb)
+PsCnt10			(MC3	FB)  : MUX 18		Ref (A4fb)
+PsCnt6			(MC5	FB)  : MUX 20		Ref (A6fb)
+PsCnt5			(MC6	FB)  : MUX 22		Ref (A7fb)
+MCP23017_PrSc0		(MC12	P)   : MUX 26		Ref (D62p)
+PsCnt9			(MC4	FB)  : MUX 28		Ref (A5fb)
+PsCnt8			(MC11	FB)  : MUX 29		Ref (A16fb)
+MCP23017_PrSc2		(MC15	P)   : MUX 32		Ref (A14p)
+GCLK1			(MC13	FB)  : MUX 37		Ref (GCLK)
+PsCnt4			(MC7	FB)  : MUX 38		Ref (A8fb)
+
+FanIn assignment for block C [11]
+{
+Clock_in,
+PsCnt7,PsCnt2,PsCnt3,PsCnt11,PsCnt0,PS1,PS2,PsCnt5,PsCnt9,PS0,
+}
+Multiplexer assignment for block C
+PsCnt7			(MC2	FB)  : MUX 0		Ref (A2fb)
+PsCnt2			(MC7	FB)  : MUX 1		Ref (A10fb)
+PsCnt3			(MC6	FB)  : MUX 3		Ref (A9fb)
+PsCnt11			(MC3	FB)  : MUX 6		Ref (A3fb)
+PsCnt0			(MC1	FB)  : MUX 8		Ref (A1fb)
+Clock_in		(MC8	FB)  : MUX 15		Ref (A12fb)
+PS1			(MC10	FB)  : MUX 21		Ref (A14fb)
+PS2			(MC9	FB)  : MUX 23		Ref (A13fb)
+PsCnt5			(MC5	FB)  : MUX 26		Ref (A7fb)
+PsCnt9			(MC4	FB)  : MUX 28		Ref (A5fb)
+PS0			(MC11	FB)  : MUX 31		Ref (A15fb)
+
+Creating JEDEC file .\Prescaler.jed ...
+
+PLCC44 programmed logic:
+-----------------------------------
+Clock_loc = ((!PS0.Q & PS1.Q & !PS2.Q & PsCnt2.Q)
+	# (PS0.Q & PS1.Q & !PS2.Q & PsCnt3.Q)
+	# (!PS0.Q & !PS1.Q & PS2.Q & PsCnt5.Q)
+	# (PS0.Q & !PS1.Q & PS2.Q & PsCnt7.Q)
+	# (!PS0.Q & PS1.Q & PS2.Q & PsCnt9.Q)
+	# (PS0.Q & PS1.Q & PS2.Q & PsCnt11.Q)
+	# (!PS0.Q & !PS1.Q & !PS2.Q & Clock_in.Q)
+	# (PS0.Q & !PS1.Q & !PS2.Q & PsCnt0.Q));
+
+Clock_in.L = !GCLK1;
+
+PS0.L = MCP23017_PrSc0;
+
+PS1.L = MCP23017_PrSc1;
+
+PsCnt0.T = 1;
+
+PS2.L = MCP23017_PrSc2;
+
+PsCnt1.T = 1;
+
+PsCnt3.T = 1;
+
+PsCnt2.T = 1;
+
+PsCnt6.T = 1;
+
+PsCnt4.T = 1;
+
+PsCnt5.T = 1;
+
+PsCnt7.T = 1;
+
+PsCnt9.T = 1;
+
+PsCnt8.T = 1;
+
+PsCnt10.T = 1;
+
+PsCnt11.T = 1;
+
+Clock_in.LE = GCLK1;
+
+PS0.LE = GCLK1;
+
+PS1.LE = GCLK1;
+
+PsCnt0.C = !GCLK1;
+
+PS2.LE = GCLK1;
+
+PsCnt1.C = !PsCnt0.Q;
+
+PsCnt3.C = !PsCnt2.Q;
+
+PsCnt2.C = !PsCnt1.Q;
+
+PsCnt6.C = !PsCnt5.Q;
+
+PsCnt4.C = !PsCnt3.Q;
+
+PsCnt5.C = !PsCnt4.Q;
+
+PsCnt7.C = !PsCnt6.Q;
+
+PsCnt9.C = !PsCnt8.Q;
+
+PsCnt8.C = !PsCnt7.Q;
+
+PsCnt10.C = !PsCnt9.Q;
+
+PsCnt11.C = !PsCnt10.Q;
+
+
+PLCC44 Pin/Node Placement:
+------------------------------------
+Pin 5  = MCP23017_PrSc2; /* MC 14 */
+Pin 6  = MCP23017_PrSc1; /* MC 11 */
+Pin 7  = TDI; /* MC 8 */
+Pin 13 = TMS; /* MC 32 */ 
+Pin 28 = Clock_loc; /* MC 40 */ 
+Pin 32 = TCK; /* MC 48 */ 
+Pin 38 = TDO; /* MC 56 */ 
+Pin 40 = MCP23017_PrSc0; /* MC 62 */ 
+Pin 43 = GCLK1;
+PINNODE 601 = PsCnt0; /* MC 1 Feedback */
+PINNODE 602 = PsCnt7; /* MC 2 Feedback */
+PINNODE 603 = PsCnt11; /* MC 3 Feedback */
+PINNODE 604 = PsCnt10; /* MC 4 Feedback */
+PINNODE 605 = PsCnt9; /* MC 5 Feedback */
+PINNODE 606 = PsCnt6; /* MC 6 Feedback */
+PINNODE 607 = PsCnt5; /* MC 7 Feedback */
+PINNODE 608 = PsCnt4; /* MC 8 Feedback */
+PINNODE 609 = PsCnt3; /* MC 9 Feedback */
+PINNODE 610 = PsCnt2; /* MC 10 Feedback */
+PINNODE 611 = PsCnt1; /* MC 11 Feedback */
+PINNODE 612 = Clock_in; /* MC 12 Feedback */
+PINNODE 613 = PS2; /* MC 13 Feedback */
+PINNODE 614 = PS1; /* MC 14 Feedback */
+PINNODE 615 = PS0; /* MC 15 Feedback */
+PINNODE 616 = PsCnt8; /* MC 16 Feedback */
+
+** Resource Usage **
+
+
+DCERP Field = Summary of Allocations.
+|||||
+|||||_Preset [p,-]       ==  p = PT preset, - No Preset.
+||||
+||||__Reset [g,r,-]      ==  g= Global AR, r = PT reset, - No reset.
+|||
+|||___Clock Enable [e,-] ==  e = Product Term, - always enabled.
+||
+||____Clock [c,g,-],     ==  c = Product term, g = Global term, - No Clock.
+|
+|_____Type [C,D,L,T],    ==  Register type C= combin, D=dff, L=latch, T=tff.
+
+For input only = INPUT.
+
+
+SO Pin Options Field = Summary of Allocations.
+||
+||_OpenCol [o,-]      ==  o = Open Collector enabled, - CMOS drive.
+|
+|__Slew [s,f]         ==  Output Slew/Drive rate, s = slow/low, f = fast/hi drive.
+
+
+MCell Pin# Oe   PinDrive       DCERP  FBDrive  DCERP  Foldback  CascadeOut     TotPT SO
+MC1   12        --                    PsCnt0   Tg---  --        --             0     f- 
+MC2   0         --                    PsCnt7   Tc---  --        --             1     f- 
+MC3   11        --                    PsCnt11  Tc---  --        --             1     f- 
+MC4   9         --                    PsCnt10  Tc---  --        --             1     f- 
+MC5   8         --                    PsCnt9   Tc---  --        --             1     f- 
+MC6   0         --                    PsCnt6   Tc---  --        --             1     f- 
+MC7   0         --                    PsCnt5   Tc---  --        --             1     f- 
+MC8   7    --   TDI            INPUT  PsCnt4   Tc---  --        --             1     f- 
+MC9   0         --                    PsCnt3   Tc---  --        --             1     f- 
+MC10  0         --                    PsCnt2   Tc---  --        --             1     f- 
+MC11  6    --   MCP23017_PrSc1 INPUT  PsCnt1   Tc---  --        --             1     f- 
+MC12  0         --                    Clock_in Lc---  --        --             2     f- 
+MC13  0         --                    PS2      Lc---  --        --             2     f- 
+MC14  5    --   MCP23017_PrSc2 INPUT  PS1      Lc---  --        --             2     f- 
+MC15  0         --                    PS0      Lc---  --        --             2     f- 
+MC16  4         --                    PsCnt8   Tc---  --        --             1     f- 
+MC17  21        --                    --              --        --             0     f- 
+MC18  0         --                    --              --        --             0     f- 
+MC19  20        --                    --              --        --             0     f- 
+MC20  19        --                    --              --        --             0     f- 
+MC21  18        --                    --              --        --             0     f- 
+MC22  0         --                    --              --        --             0     f- 
+MC23  0         --                    --              --        --             0     f- 
+MC24  17        --                    --              --        --             0     f- 
+MC25  16        --                    --              --        --             0     f- 
+MC26  0         --                    --              --        --             0     f- 
+MC27  0         --                    --              --        --             0     f- 
+MC28  0         --                    --              --        --             0     f- 
+MC29  0         --                    --              --        --             0     f- 
+MC30  14        --                    --              --        --             0     f- 
+MC31  0         --                    --              --        --             0     f- 
+MC32  13   --   TMS            INPUT  --              --        --             0     f- 
+MC33  24        --                    --              --        --             0     f- 
+MC34  0         --                    --              --        --             0     f- 
+MC35  25        --                    --              --        --             0     f- 
+MC36  26        --                    --              --        --             0     f- 
+MC37  27        --                    --              --        --             0     f- 
+MC38  0         --                    --              --        --             0     f- 
+MC39  0         --                    --              --        -> Clock_loc   5     f- 
+MC40  28   on   Clock_loc      C----  --              --        --             3     f- 
+MC41  29        --                    --              --        --             0     f- 
+MC42  0         --                    --              --        --             0     f- 
+MC43  0         --                    --              --        --             0     f- 
+MC44  0         --                    --              --        --             0     f- 
+MC45  0         --                    --              --        --             0     f- 
+MC46  31        --                    --              --        --             0     f- 
+MC47  0         --                    --              --        --             0     f- 
+MC48  32   --   TCK            INPUT  --              --        --             0     f- 
+MC49  33        --                    --              --        --             0     f- 
+MC50  0         --                    --              --        --             0     f- 
+MC51  34        --                    --              --        --             0     f- 
+MC52  36        --                    --              --        --             0     f- 
+MC53  37        --                    --              --        --             0     f- 
+MC54  0         --                    --              --        --             0     f- 
+MC55  0         --                    --              --        --             0     f- 
+MC56  38   --   TDO            C----  --              --        --             0     f- 
+MC57  39        --                    --              --        --             0     f- 
+MC58  0         --                    --              --        --             0     f- 
+MC59  0         --                    --              --        --             0     f- 
+MC60  0         --                    --              --        --             0     f- 
+MC61  0         --                    --              --        --             0     f- 
+MC62  40   --   MCP23017_PrSc0 INPUT  --              --        --             0     f- 
+MC63  0         --                    --              --        --             0     f- 
+MC64  41        --                    --              --        --             0     f- 
+MC0   2         --                    --              --        --             0     f- 
+MC0   1         --                    --              --        --             0     f- 
+MC0   44        --                    --              --        --             0     f- 
+MC0   43        GCLK1          INPUT  --              --        --             0     f- 
+
+Logic Array Block			Macro Cells	I/O Pins	Foldbacks	TotalPT	FanIN		Cascades
+A: MC1	- MC16		16/16(100%)	3/16(18%)	0/16(0%)	19/80(23%)	15/40(37%)	0
+B: MC17	- MC32		0/16(0%)	1/16(6%)	0/16(0%)	0/80(0%)	11/40(27%)	0
+C: MC33	- MC48		1/16(6%)	2/16(12%)	0/16(0%)	8/80(10%)	0/40(0%)	1
+D: MC49	- MC64		1/16(6%)	2/16(12%)	0/16(0%)	0/80(0%)	0/40(0%)	0
+
+Total dedicated input used:	1/4 	(25%)
+Total I/O pins used		8/32 	(25%)
+Total Macro cells used 		19/64 	(29%)
+Total Flip-Flop used 		16/64 	(25%)
+Total Foldback logic used 	0/64 	(0%)
+Total Nodes+FB/MCells 		18/64 	(28%)
+Total cascade used 		1
+Total input pins 			7
+Total output pins 		2
+Total Pts 				27
+Creating pla file .\Prescaler.tt3 with 0 inputs 0 outputs, 0 pins 0 nodes and 0 pterms...
+
+----------------  End fitter, Design FITS
+$Device PLCC44 fits; JTAG ON; Secure OFF
+FIT1504 completed in 0.00 seconds
