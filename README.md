@@ -7,6 +7,7 @@ Break out board for CPLD ATF1504 with an MCP23017 for I2C interfacing and remote
 # Board details
 ![Board PLCC44](./img/PLCC44.JPG)
 ![Board PLCC84](./img/PLCC84.JPG)
+![Board Stack up](./img/StackUp.JPG)
 
 # Programing procedure
 
